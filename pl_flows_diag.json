@@ -1,15 +1,15 @@
 {
- "fetched_utc": "2026-11-29T14:39:52+00:00",
+ "fetched_utc": "2026-11-30T00:04:52+00:00",
  "log": [
   {
    "tag": "A11 DE→PL 2026-11",
    "ok": true,
-   "note": "len=55476"
+   "note": "len=60145"
   },
   {
    "tag": "A11 PL→DE 2026-11",
    "ok": true,
-   "note": "len=5274"
+   "note": "len=6130"
   },
   {
    "tag": "A11 CZ→PL 2026-11",
@@ -19,7 +19,7 @@
   {
    "tag": "A11 PL→CZ 2026-11",
    "ok": true,
-   "note": "len=36771"
+   "note": "len=41320"
   },
   {
    "tag": "A11 SK→PL 2026-11",
@@ -29,37 +29,37 @@
   {
    "tag": "A11 PL→SK 2026-11",
    "ok": true,
-   "note": "len=50000"
+   "note": "len=54483"
   },
   {
    "tag": "A11 LT→PL 2026-11",
    "ok": true,
-   "note": "len=33683"
+   "note": "len=36069"
   },
   {
    "tag": "A11 PL→LT 2026-11",
    "ok": true,
-   "note": "len=29996"
+   "note": "len=32985"
   },
   {
    "tag": "A11 SE4→PL 2026-11",
    "ok": true,
-   "note": "len=32089"
+   "note": "len=32330"
   },
   {
    "tag": "A11 PL→SE4 2026-11",
    "ok": true,
-   "note": "len=16424"
+   "note": "len=16302"
   },
   {
    "tag": "A11 UA→PL 2026-11",
    "ok": true,
-   "note": "len=42029"
+   "note": "len=44652"
   },
   {
    "tag": "A11 PL→UA 2026-11",
    "ok": true,
-   "note": "len=16697"
+   "note": "len=19436"
   }
  ]
 }
