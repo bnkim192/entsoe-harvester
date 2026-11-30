@@ -43,57 +43,57 @@
     },
     {
       "item": "수요",
-      "points": 31975,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 wind_on",
-      "points": 31976,
+      "points": 31983,
       "days": 333
     },
     {
       "item": "발전 wind_off",
-      "points": 14128,
+      "points": 14135,
       "days": 147
     },
     {
       "item": "발전 solar",
-      "points": 31976,
+      "points": 31983,
       "days": 333
     },
     {
       "item": "발전 gas",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 hardcoal",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 lignite",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 biomass",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 hydro_ps",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 hydro_ror",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
       "item": "발전 hydro_res",
-      "points": 31974,
+      "points": 31982,
       "days": 333
     },
     {
