@@ -1,0 +1,1601 @@
+{
+ "fetched_utc": "2026-11-30T05:12:49+00:00",
+ "today": "2026-11-30",
+ "note": "시험 수집. 계절예보 = 앙상블 멤버 평균, 단위 기온 °C · 운량 % · 풍속 m/s. PSE = 하루 24시각 값 요약(MW). distinct = 그날 시간별 값 중 서로 다른 값 개수(1~2면 고정값으로 의심)",
+ "cities": [
+  {
+   "key": "warszawa",
+   "name": "바르샤바",
+   "lat": 52.2297,
+   "lon": 21.0122
+  },
+  {
+   "key": "szczecin",
+   "name": "슈체친",
+   "lat": 53.4285,
+   "lon": 14.5528
+  },
+  {
+   "key": "wroclaw",
+   "name": "브로츠와프",
+   "lat": 51.1079,
+   "lon": 17.0385
+  },
+  {
+   "key": "gdansk",
+   "name": "그단스크",
+   "lat": 54.352,
+   "lon": 18.6466
+  },
+  {
+   "key": "poznan",
+   "name": "포즈난",
+   "lat": 52.4064,
+   "lon": 16.9252
+  }
+ ],
+ "seasonal": {
+  "cities": {
+   "warszawa": {
+    "daily:temperature_2m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 187,
+     "days_with_value": 187,
+     "last_value_day": "2027-06-04",
+     "days_ahead": 186,
+     "monthly": {
+      "2026-11": -3.63,
+      "2026-12": 0.3,
+      "2027-01": -0.61,
+      "2027-02": -0.06,
+      "2027-03": 2.18,
+      "2027-04": 8.18,
+      "2027-05": 13.24,
+      "2027-06": 16.54
+     },
+     "first_7": {
+      "2026-11-30": -3.63,
+      "2026-12-01": -2.9,
+      "2026-12-02": -2.97,
+      "2026-12-03": -3.01,
+      "2026-12-04": 1.05,
+      "2026-12-05": 0.89,
+      "2026-12-06": 0.62
+     }
+    },
+    "daily:cloud_cover_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 186,
+     "days_with_value": 186,
+     "last_value_day": "2027-06-03",
+     "days_ahead": 185,
+     "monthly": {
+      "2026-11": 70.48,
+      "2026-12": 86.17,
+      "2027-01": 83.53,
+      "2027-02": 78.38,
+      "2027-03": 71.85,
+      "2027-04": 69.12,
+      "2027-05": 64.91,
+      "2027-06": 60.21
+     },
+     "first_7": {
+      "2026-11-30": 70.48,
+      "2026-12-01": 39.02,
+      "2026-12-02": 63.14,
+      "2026-12-03": 58.42,
+      "2026-12-04": 96.78,
+      "2026-12-05": 97.9,
+      "2026-12-06": 96.14
+     }
+    },
+    "daily:wind_speed_100m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 45,
+     "days_with_value": 45,
+     "last_value_day": "2027-01-13",
+     "days_ahead": 44,
+     "monthly": {
+      "2026-11": 7.25,
+      "2026-12": 7.0,
+      "2027-01": 6.93
+     },
+     "first_7": {
+      "2026-11-30": 7.25,
+      "2026-12-01": 5.83,
+      "2026-12-02": 5.06,
+      "2026-12-03": 5.2,
+      "2026-12-04": 6.38,
+      "2026-12-05": 6.06,
+      "2026-12-06": 5.81
+     }
+    },
+    "six_hourly:temperature_2m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:cloud_cover": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:wind_speed_100m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    }
+   },
+   "szczecin": {
+    "daily:temperature_2m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 187,
+     "days_with_value": 187,
+     "last_value_day": "2027-06-04",
+     "days_ahead": 186,
+     "monthly": {
+      "2026-11": -1.01,
+      "2026-12": 1.65,
+      "2027-01": 1.27,
+      "2027-02": 1.54,
+      "2027-03": 3.08,
+      "2027-04": 8.04,
+      "2027-05": 12.39,
+      "2027-06": 15.67
+     },
+     "first_7": {
+      "2026-11-30": -1.01,
+      "2026-12-01": -0.18,
+      "2026-12-02": -0.98,
+      "2026-12-03": 1.53,
+      "2026-12-04": 1.61,
+      "2026-12-05": 2.22,
+      "2026-12-06": 1.4
+     }
+    },
+    "daily:cloud_cover_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 186,
+     "days_with_value": 186,
+     "last_value_day": "2027-06-03",
+     "days_ahead": 185,
+     "monthly": {
+      "2026-11": 70.68,
+      "2026-12": 85.86,
+      "2027-01": 82.96,
+      "2027-02": 77.91,
+      "2027-03": 72.3,
+      "2027-04": 69.52,
+      "2027-05": 63.31,
+      "2027-06": 58.0
+     },
+     "first_7": {
+      "2026-11-30": 70.68,
+      "2026-12-01": 70.78,
+      "2026-12-02": 66.64,
+      "2026-12-03": 80.92,
+      "2026-12-04": 78.1,
+      "2026-12-05": 97.76,
+      "2026-12-06": 96.0
+     }
+    },
+    "daily:wind_speed_100m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 45,
+     "days_with_value": 45,
+     "last_value_day": "2027-01-13",
+     "days_ahead": 44,
+     "monthly": {
+      "2026-11": 7.55,
+      "2026-12": 7.21,
+      "2027-01": 7.27
+     },
+     "first_7": {
+      "2026-11-30": 7.55,
+      "2026-12-01": 5.04,
+      "2026-12-02": 6.38,
+      "2026-12-03": 6.72,
+      "2026-12-04": 6.14,
+      "2026-12-05": 5.01,
+      "2026-12-06": 5.31
+     }
+    },
+    "six_hourly:temperature_2m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:cloud_cover": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:wind_speed_100m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    }
+   },
+   "wroclaw": {
+    "daily:temperature_2m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 187,
+     "days_with_value": 187,
+     "last_value_day": "2027-06-04",
+     "days_ahead": 186,
+     "monthly": {
+      "2026-11": -3.54,
+      "2026-12": 0.55,
+      "2027-01": 0.79,
+      "2027-02": 1.48,
+      "2027-03": 3.43,
+      "2027-04": 8.57,
+      "2027-05": 12.97,
+      "2027-06": 16.11
+     },
+     "first_7": {
+      "2026-11-30": -3.54,
+      "2026-12-01": -3.91,
+      "2026-12-02": -5.68,
+      "2026-12-03": -4.36,
+      "2026-12-04": 1.41,
+      "2026-12-05": 0.73,
+      "2026-12-06": -0.06
+     }
+    },
+    "daily:cloud_cover_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 186,
+     "days_with_value": 186,
+     "last_value_day": "2027-06-03",
+     "days_ahead": 185,
+     "monthly": {
+      "2026-11": 95.74,
+      "2026-12": 81.78,
+      "2027-01": 81.68,
+      "2027-02": 76.06,
+      "2027-03": 72.37,
+      "2027-04": 69.52,
+      "2027-05": 65.97,
+      "2027-06": 60.07
+     },
+     "first_7": {
+      "2026-11-30": 95.74,
+      "2026-12-01": 31.6,
+      "2026-12-02": 22.14,
+      "2026-12-03": 45.66,
+      "2026-12-04": 98.82,
+      "2026-12-05": 99.58,
+      "2026-12-06": 94.68
+     }
+    },
+    "daily:wind_speed_100m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 45,
+     "days_with_value": 45,
+     "last_value_day": "2027-01-13",
+     "days_ahead": 44,
+     "monthly": {
+      "2026-11": 6.61,
+      "2026-12": 6.83,
+      "2027-01": 7.02
+     },
+     "first_7": {
+      "2026-11-30": 6.61,
+      "2026-12-01": 5.17,
+      "2026-12-02": 4.83,
+      "2026-12-03": 4.61,
+      "2026-12-04": 6.63,
+      "2026-12-05": 5.32,
+      "2026-12-06": 4.07
+     }
+    },
+    "six_hourly:temperature_2m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:cloud_cover": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:wind_speed_100m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    }
+   },
+   "gdansk": {
+    "daily:temperature_2m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 187,
+     "days_with_value": 187,
+     "last_value_day": "2027-06-04",
+     "days_ahead": 186,
+     "monthly": {
+      "2026-11": -2.35,
+      "2026-12": 1.55,
+      "2027-01": 0.49,
+      "2027-02": 0.42,
+      "2027-03": 1.8,
+      "2027-04": 6.56,
+      "2027-05": 10.78,
+      "2027-06": 13.7
+     },
+     "first_7": {
+      "2026-11-30": -2.35,
+      "2026-12-01": -1.69,
+      "2026-12-02": -0.99,
+      "2026-12-03": 0.7,
+      "2026-12-04": 3.46,
+      "2026-12-05": 3.43,
+      "2026-12-06": 2.99
+     }
+    },
+    "daily:cloud_cover_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 186,
+     "days_with_value": 186,
+     "last_value_day": "2027-06-03",
+     "days_ahead": 185,
+     "monthly": {
+      "2026-11": 85.52,
+      "2026-12": 87.77,
+      "2027-01": 84.19,
+      "2027-02": 79.24,
+      "2027-03": 72.56,
+      "2027-04": 66.42,
+      "2027-05": 60.96,
+      "2027-06": 57.38
+     },
+     "first_7": {
+      "2026-11-30": 85.52,
+      "2026-12-01": 58.06,
+      "2026-12-02": 78.8,
+      "2026-12-03": 79.3,
+      "2026-12-04": 88.2,
+      "2026-12-05": 90.98,
+      "2026-12-06": 96.36
+     }
+    },
+    "daily:wind_speed_100m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 45,
+     "days_with_value": 45,
+     "last_value_day": "2027-01-13",
+     "days_ahead": 44,
+     "monthly": {
+      "2026-11": 10.28,
+      "2026-12": 8.31,
+      "2027-01": 8.18
+     },
+     "first_7": {
+      "2026-11-30": 10.28,
+      "2026-12-01": 7.05,
+      "2026-12-02": 7.27,
+      "2026-12-03": 8.3,
+      "2026-12-04": 8.12,
+      "2026-12-05": 7.26,
+      "2026-12-06": 7.38
+     }
+    },
+    "six_hourly:temperature_2m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:cloud_cover": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:wind_speed_100m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    }
+   },
+   "poznan": {
+    "daily:temperature_2m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 187,
+     "days_with_value": 187,
+     "last_value_day": "2027-06-04",
+     "days_ahead": 186,
+     "monthly": {
+      "2026-11": -2.1,
+      "2026-12": 0.92,
+      "2027-01": 0.53,
+      "2027-02": 1.03,
+      "2027-03": 2.88,
+      "2027-04": 8.15,
+      "2027-05": 12.71,
+      "2027-06": 15.94
+     },
+     "first_7": {
+      "2026-11-30": -2.1,
+      "2026-12-01": -2.3,
+      "2026-12-02": -2.94,
+      "2026-12-03": -1.0,
+      "2026-12-04": 1.34,
+      "2026-12-05": 1.23,
+      "2026-12-06": 0.52
+     }
+    },
+    "daily:cloud_cover_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 186,
+     "days_with_value": 186,
+     "last_value_day": "2027-06-03",
+     "days_ahead": 185,
+     "monthly": {
+      "2026-11": 96.02,
+      "2026-12": 84.24,
+      "2027-01": 83.23,
+      "2027-02": 76.95,
+      "2027-03": 72.26,
+      "2027-04": 68.98,
+      "2027-05": 64.62,
+      "2027-06": 58.75
+     },
+     "first_7": {
+      "2026-11-30": 96.02,
+      "2026-12-01": 15.26,
+      "2026-12-02": 39.52,
+      "2026-12-03": 64.18,
+      "2026-12-04": 96.02,
+      "2026-12-05": 97.54,
+      "2026-12-06": 97.38
+     }
+    },
+    "daily:wind_speed_100m_mean": {
+     "ok": true,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      }
+     ],
+     "members": 50,
+     "first": "2026-11-30",
+     "last": "2027-07-04",
+     "points": 45,
+     "days_with_value": 45,
+     "last_value_day": "2027-01-13",
+     "days_ahead": 44,
+     "monthly": {
+      "2026-11": 7.8,
+      "2026-12": 7.26,
+      "2027-01": 7.29
+     },
+     "first_7": {
+      "2026-11-30": 7.8,
+      "2026-12-01": 5.54,
+      "2026-12-02": 5.4,
+      "2026-12-03": 6.65,
+      "2026-12-04": 6.39,
+      "2026-12-05": 5.83,
+      "2026-12-06": 5.48
+     }
+    },
+    "six_hourly:temperature_2m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:cloud_cover": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    },
+    "six_hourly:wind_speed_100m": {
+     "ok": false,
+     "tried": [
+      {
+       "forecast_days": 217,
+       "status": 200
+      },
+      {
+       "forecast_days": 183,
+       "status": 200
+      },
+      {
+       "forecast_days": null,
+       "status": 200
+      }
+     ]
+    }
+   }
+  },
+  "avg_monthly": {
+   "daily:temperature_2m_mean": {
+    "2026-11": -2.53,
+    "2026-12": 0.99,
+    "2027-01": 0.49,
+    "2027-02": 0.88,
+    "2027-03": 2.67,
+    "2027-04": 7.9,
+    "2027-05": 12.42,
+    "2027-06": 15.59
+   },
+   "daily:cloud_cover_mean": {
+    "2026-11": 83.69,
+    "2026-12": 85.16,
+    "2027-01": 83.12,
+    "2027-02": 77.71,
+    "2027-03": 72.27,
+    "2027-04": 68.71,
+    "2027-05": 63.95,
+    "2027-06": 58.88
+   },
+   "daily:wind_speed_100m_mean": {
+    "2026-11": 7.9,
+    "2026-12": 7.32,
+    "2027-01": 7.34
+   },
+   "six_hourly:temperature_2m": {},
+   "six_hourly:cloud_cover": {},
+   "six_hourly:wind_speed_100m": {}
+  }
+ },
+ "pse_pk5l_wp": [
+  {
+   "date": "2026-12-01",
+   "days_ahead": 1,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 06:04:07.557",
+   "grid_demand_fcst": {
+    "mean": 21909.0,
+    "min": 18895.0,
+    "max": 24953.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 3458.0,
+    "min": 2132.0,
+    "max": 4293.0,
+    "distinct": 24
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 1424.0,
+    "min": 0.0,
+    "max": 6852.0,
+    "distinct": 11
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "days_ahead": 3,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 06:04:07.557",
+   "grid_demand_fcst": {
+    "mean": 22247.5,
+    "min": 18923.0,
+    "max": 24710.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 3749.5,
+    "min": 3183.0,
+    "max": 4545.0,
+    "distinct": 24
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 606.0,
+    "min": 0.0,
+    "max": 2797.0,
+    "distinct": 11
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "days_ahead": 5,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 06:04:07.557",
+   "grid_demand_fcst": {
+    "mean": 19096.6,
+    "min": 17392.0,
+    "max": 20722.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 1752.6,
+    "min": 1494.0,
+    "max": 2141.0,
+    "distinct": 23
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 346.0,
+    "min": 0.0,
+    "max": 1732.0,
+    "distinct": 11
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "days_ahead": 7,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 06:04:07.557",
+   "grid_demand_fcst": {
+    "mean": 21664.4,
+    "min": 17165.0,
+    "max": 24422.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 4203.0,
+    "min": 3829.0,
+    "max": 4463.0,
+    "distinct": 23
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 371.3,
+    "min": 0.0,
+    "max": 1775.0,
+    "distinct": 11
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "days_ahead": 8,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 06:04:07.557",
+   "grid_demand_fcst": {
+    "mean": 21472.5,
+    "min": 17908.0,
+    "max": 23888.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 4461.8,
+    "min": 4279.0,
+    "max": 4804.0,
+    "distinct": 24
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 478.0,
+    "min": 0.0,
+    "max": 2313.0,
+    "distinct": 11
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "days_ahead": 9,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 00:45:51.604",
+   "grid_demand_fcst": {
+    "mean": 21630.7,
+    "min": 17901.0,
+    "max": 23928.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 315.4,
+    "min": 7.0,
+    "max": 843.0,
+    "distinct": 23
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 225.8,
+    "min": 0.0,
+    "max": 1243.0,
+    "distinct": 8
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "days_ahead": 10,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 05:34:32.081",
+   "grid_demand_fcst": {
+    "mean": 21435.0,
+    "min": 17845.0,
+    "max": 23849.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 200.8,
+    "min": 25.0,
+    "max": 409.0,
+    "distinct": 24
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 441.2,
+    "min": 0.0,
+    "max": 2029.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "days_ahead": 11,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 05:34:32.081",
+   "grid_demand_fcst": {
+    "mean": 21514.2,
+    "min": 17896.0,
+    "max": 23945.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 20.3,
+    "min": 8.0,
+    "max": 43.0,
+    "distinct": 16
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 445.8,
+    "min": 0.0,
+    "max": 2053.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "days_ahead": 12,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-30 05:34:32.081",
+   "grid_demand_fcst": {
+    "mean": 18882.8,
+    "min": 17331.0,
+    "max": 20765.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 22.2,
+    "min": 8.0,
+    "max": 45.0,
+    "distinct": 17
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 443.6,
+    "min": 0.0,
+    "max": 2044.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "days_ahead": 14,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-29 21:34:22.400",
+   "grid_demand_fcst": {
+    "mean": 21295.6,
+    "min": 17028.0,
+    "max": 24049.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 19.5,
+    "min": 8.0,
+    "max": 33.0,
+    "distinct": 15
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 446.0,
+    "min": 0.0,
+    "max": 2055.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "days_ahead": 15,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-29 21:34:22.400",
+   "grid_demand_fcst": {
+    "mean": 21729.0,
+    "min": 18148.0,
+    "max": 24147.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 20.8,
+    "min": 5.0,
+    "max": 42.0,
+    "distinct": 18
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 443.1,
+    "min": 0.0,
+    "max": 2057.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "days_ahead": 17,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-29 21:34:22.400",
+   "grid_demand_fcst": {
+    "mean": 21718.4,
+    "min": 18140.0,
+    "max": 24140.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 13.8,
+    "min": 3.0,
+    "max": 25.0,
+    "distinct": 13
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 441.4,
+    "min": 0.0,
+    "max": 2032.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "days_ahead": 21,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-29 21:34:22.400",
+   "grid_demand_fcst": {
+    "mean": 21331.2,
+    "min": 17060.0,
+    "max": 24060.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 16.0,
+    "min": 9.0,
+    "max": 24.0,
+    "distinct": 12
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 394.5,
+    "min": 0.0,
+    "max": 1816.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "days_ahead": 30,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-29 21:34:22.400",
+   "grid_demand_fcst": {
+    "mean": 18378.2,
+    "min": 15437.0,
+    "max": 20840.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 67.8,
+    "min": 40.0,
+    "max": 113.0,
+    "distinct": 20
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 401.2,
+    "min": 0.0,
+    "max": 1839.0,
+    "distinct": 9
+   }
+  },
+  {
+   "date": "2027-01-14",
+   "days_ahead": 45,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:41:47.506",
+   "grid_demand_fcst": {
+    "mean": 21132.7,
+    "min": 17958.0,
+    "max": 23775.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 50.3,
+    "min": 31.0,
+    "max": 83.0,
+    "distinct": 21
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 474.2,
+    "min": 0.0,
+    "max": 2100.0,
+    "distinct": 10
+   }
+  },
+  {
+   "date": "2027-01-15",
+   "days_ahead": 46,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:41:47.506",
+   "grid_demand_fcst": {
+    "mean": 21181.7,
+    "min": 18290.0,
+    "max": 23659.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 19.2,
+    "min": 8.0,
+    "max": 36.0,
+    "distinct": 17
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 471.6,
+    "min": 0.0,
+    "max": 2087.0,
+    "distinct": 10
+   }
+  },
+  {
+   "date": "2027-01-29",
+   "days_ahead": 60,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:41:47.506",
+   "grid_demand_fcst": {
+    "mean": 21333.1,
+    "min": 18520.0,
+    "max": 23903.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 46.2,
+    "min": 12.0,
+    "max": 76.0,
+    "distinct": 17
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 474.5,
+    "min": 0.0,
+    "max": 2106.0,
+    "distinct": 10
+   }
+  },
+  {
+   "date": "2027-02-15",
+   "days_ahead": 77,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:41:47.506",
+   "grid_demand_fcst": {
+    "mean": 20901.5,
+    "min": 16550.0,
+    "max": 23857.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 14.0,
+    "min": 3.0,
+    "max": 30.0,
+    "distinct": 18
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 867.6,
+    "min": 0.0,
+    "max": 3343.0,
+    "distinct": 12
+   }
+  },
+  {
+   "date": "2027-02-28",
+   "days_ahead": 90,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-26 13:39:12.129",
+   "grid_demand_fcst": {
+    "mean": 15666.3,
+    "min": 14206.0,
+    "max": 18347.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 20.4,
+    "min": 8.0,
+    "max": 42.0,
+    "distinct": 15
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 855.9,
+    "min": 0.0,
+    "max": 3294.0,
+    "distinct": 12
+   }
+  },
+  {
+   "date": "2027-03-15",
+   "days_ahead": 105,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:42:08.005",
+   "grid_demand_fcst": {
+    "mean": 18504.0,
+    "min": 15160.0,
+    "max": 22119.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 38.5,
+    "min": 9.0,
+    "max": 81.0,
+    "distinct": 24
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 1415.2,
+    "min": 0.0,
+    "max": 4518.0,
+    "distinct": 14
+   }
+  },
+  {
+   "date": "2027-04-15",
+   "days_ahead": 136,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:42:08.005",
+   "grid_demand_fcst": {
+    "mean": 17843.2,
+    "min": 16054.0,
+    "max": 20440.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 18.2,
+    "min": 7.0,
+    "max": 31.0,
+    "distinct": 14
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 2044.6,
+    "min": 0.0,
+    "max": 5799.0,
+    "distinct": 16
+   }
+  },
+  {
+   "date": "2027-05-15",
+   "days_ahead": 166,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:42:08.005",
+   "grid_demand_fcst": {
+    "mean": 14501.4,
+    "min": 13096.0,
+    "max": 15933.0,
+    "distinct": 23
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 34.4,
+    "min": 12.0,
+    "max": 71.0,
+    "distinct": 19
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 2349.1,
+    "min": 0.0,
+    "max": 6228.0,
+    "distinct": 18
+   }
+  },
+  {
+   "date": "2027-06-15",
+   "days_ahead": 197,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:42:30.585",
+   "grid_demand_fcst": {
+    "mean": 16656.3,
+    "min": 14634.0,
+    "max": 18353.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 8.6,
+    "min": 3.0,
+    "max": 14.0,
+    "distinct": 11
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 2460.6,
+    "min": 0.0,
+    "max": 6222.0,
+    "distinct": 18
+   }
+  },
+  {
+   "date": "2027-07-15",
+   "days_ahead": 227,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-26 06:21:34.327",
+   "grid_demand_fcst": {
+    "mean": 16668.3,
+    "min": 14386.0,
+    "max": 18738.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 17.6,
+    "min": 7.0,
+    "max": 34.0,
+    "distinct": 16
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 2591.4,
+    "min": 0.0,
+    "max": 6655.0,
+    "distinct": 18
+   }
+  },
+  {
+   "date": "2027-08-15",
+   "days_ahead": 258,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-26 06:21:34.327",
+   "grid_demand_fcst": {
+    "mean": 12254.6,
+    "min": 9968.0,
+    "max": 15388.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 32.2,
+    "min": 7.0,
+    "max": 79.0,
+    "distinct": 21
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 2278.7,
+    "min": 0.0,
+    "max": 6322.0,
+    "distinct": 17
+   }
+  },
+  {
+   "date": "2027-09-15",
+   "days_ahead": 289,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-26 06:21:54.288",
+   "grid_demand_fcst": {
+    "mean": 18363.6,
+    "min": 16550.0,
+    "max": 21498.0,
+    "distinct": 23
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 25.2,
+    "min": 6.0,
+    "max": 54.0,
+    "distinct": 15
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 1893.4,
+    "min": 0.0,
+    "max": 5767.0,
+    "distinct": 15
+   }
+  },
+  {
+   "date": "2027-10-15",
+   "days_ahead": 319,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:42:49.663",
+   "grid_demand_fcst": {
+    "mean": 19849.0,
+    "min": 17461.0,
+    "max": 22484.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 20.9,
+    "min": 9.0,
+    "max": 37.0,
+    "distinct": 16
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 1176.4,
+    "min": 0.0,
+    "max": 4233.0,
+    "distinct": 13
+   }
+  },
+  {
+   "date": "2027-11-15",
+   "days_ahead": 350,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:42:49.663",
+   "grid_demand_fcst": {
+    "mean": 20856.1,
+    "min": 16001.0,
+    "max": 24373.0,
+    "distinct": 24
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 18.7,
+    "min": 6.0,
+    "max": 34.0,
+    "distinct": 16
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 708.7,
+    "min": 0.0,
+    "max": 2892.0,
+    "distinct": 11
+   }
+  },
+  {
+   "date": "2027-12-15",
+   "days_ahead": 380,
+   "status": 200,
+   "rows": 24,
+   "publication_ts": "2026-11-27 21:43:07.744",
+   "grid_demand_fcst": {
+    "mean": 21861.0,
+    "min": 18691.0,
+    "max": 24701.0,
+    "distinct": 23
+   },
+   "fcst_wi_tot_gen": {
+    "mean": 26.5,
+    "min": 7.0,
+    "max": 53.0,
+    "distinct": 21
+   },
+   "fcst_pv_tot_gen": {
+    "mean": 498.8,
+    "min": 0.0,
+    "max": 2319.0,
+    "distinct": 9
+   }
+  }
+ ],
+ "log": [
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  },
+  {
+   "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
+   "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='seasonal-api.open-meteo.com', port=443): Read timed out. (read timeout=180)\"))"
+  }
+ ]
+}
