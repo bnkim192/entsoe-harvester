@@ -1,0 +1,46 @@
+# 날씨·수요 전망 자동 수집 시험 (2026-11-30) → probe_forecast.json
+# .github/workflows/probe.yml 경로에 두어야 인식됨. 수동 실행 전용(Actions 탭 → PL Forecast Probe → Run workflow)
+# 기존 워크플로·자료 파일은 건드리지 않음.
+name: PL Forecast Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: entsoe-commit
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: 계절예보(Open-Meteo) + PSE 전망(pk5l-wp) 시험 수집
+        continue-on-error: true
+        run: python probe_forecast.py
+      - name: commit back (결과만 따로 옮겨 저장)
+        run: |
+          set -e
+          if [ ! -f probe_forecast.json ]; then echo "::error::probe_forecast.json 이 만들어지지 않았습니다"; exit 1; fi
+          cp probe_forecast.json /tmp/probe_forecast.json
+          git config user.name "entsoe-bot"
+          git config user.email "entsoe-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/probe_forecast.json .
+            git add probe_forecast.json
+            if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+            git commit -m "chore: forecast probe $(date +%F)"
+            if git push origin HEAD:main; then echo "push 완료"; exit 0; fi
+            echo "push 실패, 15초 후 재시도 ($i/5)"
+            sleep 15
+          done
+          echo "::error::저장 실패(5회)"
+          exit 1
