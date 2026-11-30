@@ -2,7 +2,7 @@
   "source": "ENTSO-E A44 PL day-ahead",
   "zone": "PL",
   "unit": "EUR/MWh monthly avg",
-  "months": 84,
+  "months": 85,
   "series": [
     {
       "ym": "2019-12",
@@ -421,8 +421,13 @@
     },
     {
       "ym": "2026-11",
-      "eur_mwh": 240.79,
-      "hours": 2774
+      "eur_mwh": 240.75,
+      "hours": 2778
+    },
+    {
+      "ym": "2026-12",
+      "eur_mwh": 249.49,
+      "hours": 92
     }
   ]
 }
