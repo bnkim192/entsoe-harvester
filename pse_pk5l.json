@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T00:11:49+00:00",
+ "fetched_utc": "2026-12-03T05:28:15+00:00",
  "source": "PSE raporty.pse.pl API unav-pk5l (Plan Koordynacyjny 5-letni, Remonty)",
  "reason_codes": {
   "RK": "대정비",
@@ -7,7 +7,7 @@
   "RB": "일상 정비",
   "RA": "긴급 정비"
  },
- "rows_total": 152,
+ "rows_total": 157,
  "y2027": [
   {
    "plant": "Pątnów 2",
@@ -164,6 +164,17 @@
    "published": "2025-12-23 09:40:10.582"
   },
   {
+   "plant": "Jaworzno 3",
+   "unit": "JW3_2S05",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2027-01-04 00:00:00",
+   "end": "2027-02-09 00:00:00",
+   "published": "2026-12-02 08:44:11.181"
+  },
+  {
    "plant": "Turów",
    "unit": "TUR 2-06",
    "type": "POS",
@@ -195,6 +206,28 @@
    "start": "2027-02-06 00:00:00",
    "end": "2027-03-01 00:00:00",
    "published": "2026-12-01 09:58:12.087"
+  },
+  {
+   "plant": "Jaworzno 3",
+   "unit": "JW3_2S01",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2027-02-11 00:00:00",
+   "end": "2027-03-14 00:00:00",
+   "published": "2026-12-02 08:45:16.644"
+  },
+  {
+   "plant": "Jaworzno 3",
+   "unit": "JW3_2S02",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2027-02-11 00:00:00",
+   "end": "2027-03-14 00:00:00",
+   "published": "2026-12-02 08:45:12.540"
   },
   {
    "plant": "Jaworzno 3",
@@ -1684,17 +1717,6 @@
    "published": "2026-12-01 08:09:12.142"
   },
   {
-   "plant": "Kozienice 1",
-   "unit": "KOZ12S08",
-   "type": "POS",
-   "reason": "RB",
-   "reason_ko": "일상 정비",
-   "state": "AK",
-   "start": "2026-12-02 00:00:00",
-   "end": "2026-12-03 22:00:00",
-   "published": "2026-12-01 06:15:12.878"
-  },
-  {
    "plant": "Turów",
    "unit": "TUR 2-03",
    "type": "POS",
@@ -1704,6 +1726,28 @@
    "start": "2026-12-02 00:00:00",
    "end": "2026-12-07 00:00:00",
    "published": "2026-12-01 06:15:19.393"
+  },
+  {
+   "plant": "Kozienice 1",
+   "unit": "KOZ12S08",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-02 00:14:00",
+   "end": "2026-12-03 22:00:00",
+   "published": "2026-12-02 02:59:11.580"
+  },
+  {
+   "plant": "Jaworzno 3",
+   "unit": "JW3_1S03",
+   "type": "POS",
+   "reason": "RA",
+   "reason_ko": "긴급 정비",
+   "state": "AK",
+   "start": "2026-12-02 00:38:00",
+   "end": "2026-12-02 03:30:00",
+   "published": "2026-12-02 04:54:12.197"
   },
   {
    "plant": "Połaniec",
@@ -1726,6 +1770,17 @@
    "start": "2026-12-02 21:00:00",
    "end": "2026-12-07 00:00:00",
    "published": "2026-12-01 17:26:11.557"
+  },
+  {
+   "plant": "Połaniec",
+   "unit": "POL_2S04",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-04 00:00:00",
+   "end": "2026-12-07 00:00:00",
+   "published": "2026-12-02 10:37:12.399"
   },
   {
    "plant": "Płock",
@@ -1794,17 +1849,17 @@
   {
    "from": "2026-12-01",
    "to": "2027-01-01",
-   "rows": 12
+   "rows": 14
   },
   {
    "from": "2027-01-01",
    "to": "2027-02-01",
-   "rows": 2
+   "rows": 3
   },
   {
    "from": "2027-02-01",
    "to": "2027-03-01",
-   "rows": 9
+   "rows": 11
   },
   {
    "from": "2027-03-01",
