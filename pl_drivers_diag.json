@@ -2,23 +2,23 @@
   "collect": [
     {
       "item": "가격 PL",
-      "points": 32352,
-      "days": 337
+      "points": 32448,
+      "days": 338
     },
     {
       "item": "가격 DE",
-      "points": 32352,
-      "days": 337
+      "points": 32448,
+      "days": 338
     },
     {
       "item": "가격 CZ",
-      "points": 32352,
-      "days": 337
+      "points": 32448,
+      "days": 338
     },
     {
       "item": "가격 SK",
-      "points": 32256,
-      "days": 336
+      "points": 32352,
+      "days": 337
     },
     {
       "item": "가격 LT",
@@ -27,8 +27,8 @@
     },
     {
       "item": "가격 SE4",
-      "points": 32352,
-      "days": 337
+      "points": 32448,
+      "days": 338
     },
     {
       "item": "가격 UA 코드·통화",
@@ -37,64 +37,71 @@
     },
     {
       "item": "가격 UA",
-      "points": 8088,
-      "days": 337,
-      "fx_days": 344
+      "points": 8112,
+      "days": 338,
+      "fx_days": 345
     },
     {
       "item": "수요",
-      "points": 32275,
-      "days": 336
+      "points": 29354,
+      "days": 305
     },
     {
       "item": "발전 wind_on",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 wind_off",
-      "points": 14428,
+      "points": 14483,
       "days": 150
     },
     {
       "item": "발전 solar",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 gas",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 hardcoal",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 lignite",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 biomass",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 hydro_ps",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 hydro_ror",
-      "points": 32276,
+      "points": 32331,
       "days": 336
     },
     {
       "item": "발전 hydro_res",
-      "points": 32276,
+      "points": 32331,
       "days": 336
+    },
+    {
+      "item": "기상예보 Warszawa",
+      "hours": 720,
+      "last": "2026-12-18T23:00",
+      "wind_last": "2026-12-18T23:00",
+      "temp_last": "2026-12-18T23:00"
     },
     {
       "item": "기상예보 Pomorze",
@@ -113,7 +120,7 @@
     {
       "item": "기상",
       "days": 336,
-      "forecast_days": 0
+      "forecast_days": 16
     }
   ],
   "skipped_currency": [
@@ -159,9 +166,9 @@
       "chg_pct": 100.56344515776642
     },
     "load": {
-      "base": 17980.09837659226,
-      "spike": 20483.26532010135,
-      "chg_pct": 13.921875682103524
+      "base": 17625.585772569444,
+      "spike": 20768.22996578874,
+      "chg_pct": 17.83001276536391
     },
     "wind": {
       "base": 3076.7207709821428,
@@ -174,9 +181,9 @@
       "chg_pct": -57.52823228008231
     },
     "resload": {
-      "base": 12260.200396354167,
-      "spike": 16053.201909628378,
-      "chg_pct": 30.937516440613333
+      "base": 11773.765205729165,
+      "spike": 15644.140435340021,
+      "chg_pct": 32.872875940548866
     },
     "gas": {
       "base": 1722.495698422619,
@@ -205,25 +212,25 @@
     }
   },
   "verdict": {
-    "base_days": 56,
-    "spike_days": 37,
-    "px_base": 152.59187336309523,
-    "px_spike": 238.18768862612612,
-    "rise": 85.59581526303089,
-    "res_base_gw": 12.260200396354167,
-    "res_spike_gw": 16.053201909628378,
+    "base_days": 36,
+    "spike_days": 26,
+    "px_base": 150.58786747685184,
+    "px_spike": 230.1048237179487,
+    "rise": 79.51695624109686,
+    "res_base_gw": 11.773765205729166,
+    "res_spike_gw": 15.644140435340022,
     "fit_simple": {
-      "per_gw": 13.712889773247861,
-      "r2": 0.7678159259675315,
-      "explained": 52.013011661291586
+      "per_gw": 13.743115406963742,
+      "r2": 0.8180462465274829,
+      "explained": 53.191013448795786
     },
     "fit_trend": {
-      "per_gw": 14.339709645459052,
-      "per_day": -0.3315300468144569,
-      "r2": 0.7875088193657546,
-      "explained_res": 54.39054038513898,
-      "explained_trend": -15.416147176872247,
-      "unexplained": 46.62142205476415
+      "per_gw": 13.873886471059166,
+      "per_day": -0.2784021428009065,
+      "r2": 0.8252425318779861,
+      "explained_res": 53.69714653602056,
+      "explained_trend": -17.260932853656204,
+      "unexplained": 43.08074255873251
     },
     "pl_vs_de": "지역 공통(독일도 비슷하게 상승)"
   }
