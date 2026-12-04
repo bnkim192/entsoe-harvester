@@ -1,163 +1,149 @@
 {
  "source": "ENTSO-E A80(발전기)·A77(발전소) Unavailability",
  "zone": "PL",
- "fetched_utc": "2026-12-03T05:33:49+00:00",
- "today_pl": "2026-12-03",
- "until_pl": "2027-11-30",
+ "fetched_utc": "2026-12-04T06:22:15+00:00",
+ "today_pl": "2026-12-04",
+ "until_pl": "2027-12-01",
  "note": "미리 공시된 계획정지 기준(고장정지·늦은 공시는 빠짐, 일정은 바뀔 수 있음). 정지 MW = 정격 − 정지 중 최저 가용용량. 하루 중 일부라도 겹치면 그날 합계에 포함(최대치에 가까움). 같은 발전기는 그날 가장 큰 정지 1건만 셈. 폴란드는 A77(발전소 단위) 자료가 없어 A80(발전기 단위)만 씀.",
  "daily": {
-  "2026-12-02": {
-   "n": 36,
-   "unavail_mw": 9971.5,
-   "by_type": {
-    "계획": 8590.5,
-    "고장": 1381.0
-   },
-   "by_fuel": {
-    "갈탄": 2895.0,
-    "가스": 1284.1,
-    "유연탄": 5655.6,
-    "양수": 136.8
-   }
-  },
   "2026-12-03": {
-   "n": 29,
-   "unavail_mw": 7890.5,
+   "n": 31,
+   "unavail_mw": 8292.5,
    "by_type": {
-    "계획": 7406.5,
-    "고장": 484.0
+    "계획": 7481.5,
+    "고장": 811.0
    },
    "by_fuel": {
     "갈탄": 2606.0,
-    "가스": 1269.1,
-    "유연탄": 3878.6,
+    "가스": 1264.1,
+    "유연탄": 4285.6,
     "양수": 136.8
    }
   },
   "2026-12-04": {
-   "n": 21,
-   "unavail_mw": 6237.5,
+   "n": 31,
+   "unavail_mw": 8435.4,
    "by_type": {
-    "계획": 5753.5,
-    "고장": 484.0
+    "계획": 7524.5,
+    "고장": 910.9
    },
    "by_fuel": {
-    "갈탄": 1828.0,
-    "가스": 1269.1,
-    "유연탄": 3003.6,
+    "갈탄": 2646.0,
+    "가스": 1154.1,
+    "유연탄": 4498.5,
     "양수": 136.8
    }
   },
   "2026-12-05": {
-   "n": 20,
-   "unavail_mw": 6631.5,
+   "n": 30,
+   "unavail_mw": 8573.0,
    "by_type": {
-    "계획": 6147.5,
-    "고장": 484.0
+    "계획": 7872.0,
+    "고장": 701.0
    },
    "by_fuel": {
     "갈탄": 2527.0,
-    "가스": 1154.1,
-    "유연탄": 2813.6,
-    "양수": 136.8
+    "가스": 1274.1,
+    "유연탄": 4456.6,
+    "양수": 315.3
    }
   },
   "2026-12-06": {
-   "n": 19,
-   "unavail_mw": 6405.5,
+   "n": 25,
+   "unavail_mw": 7649.5,
    "by_type": {
-    "계획": 5921.5,
-    "고장": 484.0
+    "계획": 6948.5,
+    "고장": 701.0
    },
    "by_fuel": {
     "갈탄": 2301.0,
     "가스": 1154.1,
-    "유연탄": 2813.6,
+    "유연탄": 4057.6,
     "양수": 136.8
    }
   },
   "2026-12-07": {
-   "n": 13,
-   "unavail_mw": 4503.2,
+   "n": 16,
+   "unavail_mw": 5151.2,
    "by_type": {
-    "계획": 4019.2,
+    "계획": 4667.2,
     "고장": 484.0
    },
    "by_fuel": {
     "갈탄": 1717.0,
-    "유연탄": 2165.4,
+    "유연탄": 2813.4,
     "가스": 484.0,
     "양수": 136.8
    }
   },
   "2026-12-08": {
-   "n": 11,
-   "unavail_mw": 3662.2,
+   "n": 14,
+   "unavail_mw": 4458.2,
    "by_type": {
-    "계획": 3662.2
+    "계획": 4458.2
    },
    "by_fuel": {
     "갈탄": 1717.0,
-    "유연탄": 1808.4,
+    "유연탄": 2604.4,
     "양수": 136.8
    }
   },
   "2026-12-09": {
-   "n": 11,
-   "unavail_mw": 3662.2,
+   "n": 14,
+   "unavail_mw": 4458.2,
    "by_type": {
-    "계획": 3662.2
+    "계획": 4458.2
    },
    "by_fuel": {
     "갈탄": 1717.0,
-    "유연탄": 1808.4,
+    "유연탄": 2604.4,
     "양수": 136.8
    }
   },
   "2026-12-10": {
-   "n": 11,
-   "unavail_mw": 3662.2,
+   "n": 14,
+   "unavail_mw": 4458.2,
    "by_type": {
-    "계획": 3662.2
+    "계획": 4458.2
    },
    "by_fuel": {
     "갈탄": 1717.0,
-    "유연탄": 1808.4,
+    "유연탄": 2604.4,
     "양수": 136.8
    }
   },
   "2026-12-11": {
-   "n": 10,
-   "unavail_mw": 3305.2,
+   "n": 13,
+   "unavail_mw": 4101.2,
    "by_type": {
-    "계획": 3305.2
+    "계획": 4101.2
    },
    "by_fuel": {
     "갈탄": 1360.0,
-    "유연탄": 1808.4,
+    "유연탄": 2604.4,
     "양수": 136.8
    }
   },
   "2026-12-12": {
-   "n": 9,
-   "unavail_mw": 2524.2,
+   "n": 10,
+   "unavail_mw": 2741.2,
    "by_type": {
-    "계획": 2524.2
+    "계획": 2741.2
    },
    "by_fuel": {
-    "유연탄": 1808.4,
+    "유연탄": 2025.4,
     "갈탄": 579.0,
     "양수": 136.8
    }
   },
   "2026-12-13": {
-   "n": 9,
-   "unavail_mw": 2524.2,
+   "n": 10,
+   "unavail_mw": 2741.2,
    "by_type": {
-    "계획": 2524.2
+    "계획": 2741.2
    },
    "by_fuel": {
-    "유연탄": 1808.4,
+    "유연탄": 2025.4,
     "갈탄": 579.0,
     "양수": 136.8
    }
@@ -187,326 +173,326 @@
    }
   },
   "2026-12-16": {
-   "n": 6,
-   "unavail_mw": 2108.0,
+   "n": 7,
+   "unavail_mw": 2247.1,
    "by_type": {
-    "계획": 2108.0
+    "계획": 2247.1
    },
    "by_fuel": {
-    "유연탄": 1530.2,
+    "유연탄": 1669.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-17": {
-   "n": 6,
-   "unavail_mw": 2108.0,
+   "n": 7,
+   "unavail_mw": 2247.1,
    "by_type": {
-    "계획": 2108.0
+    "계획": 2247.1
    },
    "by_fuel": {
-    "유연탄": 1530.2,
+    "유연탄": 1669.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-18": {
-   "n": 6,
-   "unavail_mw": 2108.0,
+   "n": 7,
+   "unavail_mw": 2247.1,
    "by_type": {
-    "계획": 2108.0
+    "계획": 2247.1
    },
    "by_fuel": {
-    "유연탄": 1530.2,
+    "유연탄": 1669.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-19": {
-   "n": 6,
-   "unavail_mw": 2108.0,
+   "n": 7,
+   "unavail_mw": 2247.1,
    "by_type": {
-    "계획": 2108.0
+    "계획": 2247.1
    },
    "by_fuel": {
-    "유연탄": 1530.2,
+    "유연탄": 1669.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-20": {
-   "n": 6,
-   "unavail_mw": 2108.0,
+   "n": 7,
+   "unavail_mw": 2247.1,
    "by_type": {
-    "계획": 2108.0
+    "계획": 2247.1
    },
    "by_fuel": {
-    "유연탄": 1530.2,
+    "유연탄": 1669.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-21": {
-   "n": 6,
-   "unavail_mw": 2108.0,
+   "n": 7,
+   "unavail_mw": 2247.1,
    "by_type": {
-    "계획": 2108.0
+    "계획": 2247.1
    },
    "by_fuel": {
-    "유연탄": 1530.2,
+    "유연탄": 1669.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-22": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-23": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-24": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-25": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-26": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-27": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-28": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-29": {
-   "n": 7,
-   "unavail_mw": 2941.0,
+   "n": 8,
+   "unavail_mw": 3080.1,
    "by_type": {
-    "계획": 2941.0
+    "계획": 3080.1
    },
    "by_fuel": {
-    "유연탄": 2363.2,
+    "유연탄": 2502.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-30": {
-   "n": 6,
-   "unavail_mw": 2586.0,
+   "n": 7,
+   "unavail_mw": 2725.1,
    "by_type": {
-    "계획": 2586.0
+    "계획": 2725.1
    },
    "by_fuel": {
-    "유연탄": 2008.2,
+    "유연탄": 2147.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2026-12-31": {
-   "n": 6,
-   "unavail_mw": 2586.0,
+   "n": 7,
+   "unavail_mw": 2725.1,
    "by_type": {
-    "계획": 2586.0
+    "계획": 2725.1
    },
    "by_fuel": {
-    "유연탄": 2008.2,
+    "유연탄": 2147.3,
     "갈탄": 441.0,
     "양수": 136.8
    }
   },
   "2027-01-01": {
-   "n": 4,
-   "unavail_mw": 1714.9,
+   "n": 5,
+   "unavail_mw": 1854.0,
    "by_type": {
-    "계획": 1714.9
+    "계획": 1854.0
    },
    "by_fuel": {
-    "유연탄": 1578.1,
+    "유연탄": 1717.2,
     "양수": 136.8
    }
   },
   "2027-01-02": {
-   "n": 4,
-   "unavail_mw": 1714.9,
+   "n": 5,
+   "unavail_mw": 1854.0,
    "by_type": {
-    "계획": 1714.9
+    "계획": 1854.0
    },
    "by_fuel": {
-    "유연탄": 1578.1,
+    "유연탄": 1717.2,
     "양수": 136.8
    }
   },
   "2027-01-03": {
-   "n": 4,
-   "unavail_mw": 1714.9,
+   "n": 5,
+   "unavail_mw": 1854.0,
    "by_type": {
-    "계획": 1714.9
+    "계획": 1854.0
    },
    "by_fuel": {
-    "유연탄": 1578.1,
+    "유연탄": 1717.2,
     "양수": 136.8
    }
   },
   "2027-01-04": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-05": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-06": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-07": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-08": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-09": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-10": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-11": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
   "2027-01-12": {
-   "n": 5,
-   "unavail_mw": 1920.8,
+   "n": 6,
+   "unavail_mw": 2059.9,
    "by_type": {
-    "계획": 1920.8
+    "계획": 2059.9
    },
    "by_fuel": {
-    "유연탄": 1784.0,
+    "유연탄": 1923.1,
     "양수": 136.8
    }
   },
@@ -4469,6 +4455,18 @@
     "갈탄": 361.0,
     "양수": 136.8
    }
+  },
+  "2027-12-01": {
+   "n": 5,
+   "unavail_mw": 1474.8,
+   "by_type": {
+    "계획": 1474.8
+   },
+   "by_fuel": {
+    "유연탄": 977.0,
+    "갈탄": 361.0,
+    "양수": 136.8
+   }
   }
  },
  "outages": [
@@ -4745,22 +4743,6 @@
    "reason": "Short-term planned outage"
   },
   {
-   "mrid": "34DtU8hDWNj6_FIj22o7bQ",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Jaworzno 2 JWCD",
-   "unit": "Jaworzno 2 B7",
-   "fuel": "유연탄",
-   "nominal_mw": 834.0,
-   "avail_min_mw": 377.0,
-   "unavail_mw": 457.0,
-   "start_utc": "2026-12-02T01:00:00+00:00",
-   "end_utc": "2026-12-02T02:45:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
    "mrid": "9Cq4yPKf8238BWvQ6wlVFQ",
    "rev": 1,
    "status": null,
@@ -4774,6 +4756,22 @@
    "unavail_mw": 457.0,
    "start_utc": "2026-12-03T01:00:00+00:00",
    "end_utc": "2026-12-03T02:45:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "Tvqzq9dMTbK3J3qqG2nyOQ",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Jaworzno 2 JWCD",
+   "unit": "Jaworzno 2 B7",
+   "fuel": "유연탄",
+   "nominal_mw": 834.0,
+   "avail_min_mw": 377.0,
+   "unavail_mw": 457.0,
+   "start_utc": "2026-12-04T01:00:00+00:00",
+   "end_utc": "2026-12-04T02:45:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -4823,22 +4821,6 @@
    "start_utc": "2027-04-02T22:00:00+00:00",
    "end_utc": "2027-05-23T09:00:00+00:00",
    "reason": "Medium-term planned overhaul"
-  },
-  {
-   "mrid": "SJOLst4uVTg9Hbr-T2mbrw",
-   "rev": 5,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Pątnów 2",
-   "unit": "Pątnów 2 B9",
-   "fuel": "갈탄",
-   "nominal_mw": 441.0,
-   "avail_min_mw": 0.0,
-   "unavail_mw": 441.0,
-   "start_utc": "2026-11-26T23:37:00+00:00",
-   "end_utc": "2026-12-02T15:15:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
    "mrid": "REUxN0vtvRH4iCjl41XAnw",
@@ -5017,19 +4999,19 @@
    "reason": "Medium-term planned overhaul"
   },
   {
-   "mrid": "ybsDqssJwd_maCKtgHGTZg",
-   "rev": 4,
+   "mrid": "ZYs2Btc-x0lXJ-yB9EsL_g",
+   "rev": 2,
    "status": null,
    "doc": "A80",
    "type": "계획",
    "plant": "Opole",
-   "unit": "Opole B3",
+   "unit": "Opole B2",
    "fuel": "유연탄",
    "nominal_mw": 358.0,
    "avail_min_mw": 0.0,
    "unavail_mw": 358.0,
-   "start_utc": "2026-11-16T23:00:00+00:00",
-   "end_utc": "2026-12-02T19:00:00+00:00",
+   "start_utc": "2026-12-03T23:07:00+00:00",
+   "end_utc": "2026-12-11T23:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -5098,7 +5080,7 @@
   },
   {
    "mrid": "D3oiemVdT-przFjdBNu1Nw",
-   "rev": 2,
+   "rev": 3,
    "status": null,
    "doc": "A80",
    "type": "계획",
@@ -5109,7 +5091,7 @@
    "avail_min_mw": 0.0,
    "unavail_mw": 357.0,
    "start_utc": "2026-11-20T23:00:00+00:00",
-   "end_utc": "2026-12-07T23:00:00+00:00",
+   "end_utc": "2026-12-03T05:45:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -5225,54 +5207,6 @@
    "reason": "Medium-term planned overhaul"
   },
   {
-   "mrid": "uTK5C2UHDjGJHNYUXy6UvQ",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "고장",
-   "plant": "Opole",
-   "unit": "Opole B6",
-   "fuel": "유연탄",
-   "nominal_mw": 833.0,
-   "avail_min_mw": 503.0,
-   "unavail_mw": 330.0,
-   "start_utc": "2026-12-02T03:00:00+00:00",
-   "end_utc": "2026-12-02T04:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "UDvMQc34OGybKylB4xMNNw",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B11",
-   "fuel": "갈탄",
-   "nominal_mw": 444.0,
-   "avail_min_mw": 187.0,
-   "unavail_mw": 257.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T04:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "LkHMZ5blfuYABg982k0F2Q",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B11",
-   "fuel": "갈탄",
-   "nominal_mw": 444.0,
-   "avail_min_mw": 187.0,
-   "unavail_mw": 257.0,
-   "start_utc": "2026-12-02T21:45:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
    "mrid": "ruEl6OWNAMws-Xc2Vcwe_A",
    "rev": 1,
    "status": null,
@@ -5305,6 +5239,38 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
+   "mrid": "ywZ-Ci3lU05LD9rLqZO5mQ",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B11",
+   "fuel": "갈탄",
+   "nominal_mw": 444.0,
+   "avail_min_mw": 197.0,
+   "unavail_mw": 247.0,
+   "start_utc": "2026-12-03T23:00:00+00:00",
+   "end_utc": "2026-12-04T04:30:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "CJ_1ial3oy_K1BjvwtTdYg",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B11",
+   "fuel": "갈탄",
+   "nominal_mw": 444.0,
+   "avail_min_mw": 197.0,
+   "unavail_mw": 247.0,
+   "start_utc": "2026-12-04T22:45:00+00:00",
+   "end_utc": "2026-12-04T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
    "mrid": "mier-YpPMs2uisGWSsrvvQ",
    "rev": 6,
    "status": null,
@@ -5319,54 +5285,6 @@
    "start_utc": "2027-05-28T22:00:00+00:00",
    "end_utc": "2027-08-25T04:00:00+00:00",
    "reason": "Long-term planned overhaul"
-  },
-  {
-   "mrid": "r3AbqnWepGsTGeCOBOFjzQ",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "고장",
-   "plant": "Połaniec",
-   "unit": "Połaniec B2",
-   "fuel": "유연탄",
-   "nominal_mw": 227.1,
-   "avail_min_mw": 0.0,
-   "unavail_mw": 227.1,
-   "start_utc": "2026-11-27T23:40:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "PqOuyCaCY-2GOIz4xA776g",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Połaniec",
-   "unit": "Połaniec B6",
-   "fuel": "유연탄",
-   "nominal_mw": 226.0,
-   "avail_min_mw": 0.0,
-   "unavail_mw": 226.0,
-   "start_utc": "2026-11-29T21:01:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "WwPOyPRNjhNBFkxLPTN2VA",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Połaniec",
-   "unit": "Połaniec B4",
-   "fuel": "유연탄",
-   "nominal_mw": 226.0,
-   "avail_min_mw": 0.0,
-   "unavail_mw": 226.0,
-   "start_utc": "2026-12-03T23:00:00+00:00",
-   "end_utc": "2026-12-06T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
    "mrid": "aCK9hqAqDO7BNFYQJKeHnw",
@@ -5450,7 +5368,7 @@
   },
   {
    "mrid": "j0JCjxoJ8KO2n0xPy600DA",
-   "rev": 2,
+   "rev": 3,
    "status": null,
    "doc": "A80",
    "type": "계획",
@@ -5461,7 +5379,7 @@
    "avail_min_mw": 0.0,
    "unavail_mw": 221.0,
    "start_utc": "2026-11-27T18:01:00+00:00",
-   "end_utc": "2026-12-03T23:00:00+00:00",
+   "end_utc": "2026-12-11T23:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -5481,22 +5399,6 @@
    "reason": "Long-term planned overhaul"
   },
   {
-   "mrid": "MvZdqDEydb1JF5yxIa7abg",
-   "rev": 5,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Ostrołęka B",
-   "unit": "Ostrołęka B B01",
-   "fuel": "유연탄",
-   "nominal_mw": 217.0,
-   "avail_min_mw": 0.0,
-   "unavail_mw": 217.0,
-   "start_utc": "2026-11-23T23:16:00+00:00",
-   "end_utc": "2026-12-02T22:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
    "mrid": "uWWqx37kJCbKcFamtMSa3Q",
    "rev": 3,
    "status": null,
@@ -5510,6 +5412,22 @@
    "unavail_mw": 217.0,
    "start_utc": "2026-11-29T02:05:00+00:00",
    "end_utc": "2026-12-03T00:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "aDJTQC30lzrF_yZFaucVyA",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Ostrołęka B",
+   "unit": "Ostrołęka B B03",
+   "fuel": "유연탄",
+   "nominal_mw": 217.0,
+   "avail_min_mw": 0.0,
+   "unavail_mw": 217.0,
+   "start_utc": "2026-12-04T21:00:00+00:00",
+   "end_utc": "2026-12-13T23:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -5543,6 +5461,38 @@
    "start_utc": "2027-10-03T22:00:00+00:00",
    "end_utc": "2027-12-03T23:00:00+00:00",
    "reason": "Medium-term planned overhaul"
+  },
+  {
+   "mrid": "BIp9xt8bYeOcLBrZvK0g4w",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "고장",
+   "plant": "Ostrołęka B",
+   "unit": "Ostrołęka B B01",
+   "fuel": "유연탄",
+   "nominal_mw": 217.0,
+   "avail_min_mw": 0.0,
+   "unavail_mw": 217.0,
+   "start_utc": "2026-12-03T15:38:00+00:00",
+   "end_utc": "2026-12-06T23:00:00+00:00",
+   "reason": "Unplanned outage"
+  },
+  {
+   "mrid": "RMfKl_dp2vUstr8cD0mAQg",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Kozienice 1",
+   "unit": "Kozienice 1 B4",
+   "fuel": "유연탄",
+   "nominal_mw": 213.0,
+   "avail_min_mw": 0.0,
+   "unavail_mw": 213.0,
+   "start_utc": "2026-12-04T23:01:00+00:00",
+   "end_utc": "2026-12-06T23:00:00+00:00",
+   "reason": "Short-term planned outage"
   },
   {
    "mrid": "GZEoFyOIO3sX3xHJokhpaw",
@@ -5753,24 +5703,24 @@
    "reason": "Short-term planned outage"
   },
   {
-   "mrid": "XQKD0Rzcs5OM3b7XOkgvsg",
-   "rev": 3,
+   "mrid": "htble8cz28HkZEqTDoIDyg",
+   "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "고장",
    "plant": "Jaworzno 3",
-   "unit": "Jaworzno 3 B3",
+   "unit": "Jaworzno 3 B1",
    "fuel": "유연탄",
    "nominal_mw": 209.9,
    "avail_min_mw": 0.0,
    "unavail_mw": 209.9,
-   "start_utc": "2026-12-01T23:38:00+00:00",
-   "end_utc": "2026-12-02T02:30:00+00:00",
+   "start_utc": "2026-12-03T23:46:00+00:00",
+   "end_utc": "2026-12-04T07:00:00+00:00",
    "reason": "Unplanned outage"
   },
   {
-   "mrid": "sOwE4PFTpV6MKM4bs6EtkQ",
-   "rev": 5,
+   "mrid": "vSXG9JJFzOCXBUahPILw4g",
+   "rev": 2,
    "status": null,
    "doc": "A80",
    "type": "계획",
@@ -5780,9 +5730,25 @@
    "nominal_mw": 209.0,
    "avail_min_mw": 0.0,
    "unavail_mw": 209.0,
-   "start_utc": "2026-11-26T23:06:00+00:00",
-   "end_utc": "2026-12-02T20:00:00+00:00",
+   "start_utc": "2026-12-04T21:00:00+00:00",
+   "end_utc": "2026-12-07T23:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "zwXOjinedDr80BgnuhDinA",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Rybnik",
+   "unit": "Rybnik B6",
+   "fuel": "유연탄",
+   "nominal_mw": 209.0,
+   "avail_min_mw": 0.0,
+   "unavail_mw": 209.0,
+   "start_utc": "2026-12-04T23:00:00+00:00",
+   "end_utc": "2026-12-05T05:00:00+00:00",
+   "reason": "Short-term planned outage"
   },
   {
    "mrid": "fEhfoeh6hr81jCyolFMPIw",
@@ -5818,7 +5784,7 @@
   },
   {
    "mrid": "VqW4KD2O8iuRUYkhISZApg",
-   "rev": 2,
+   "rev": 3,
    "status": null,
    "doc": "A80",
    "type": "계획",
@@ -5829,7 +5795,7 @@
    "avail_min_mw": 0.0,
    "unavail_mw": 206.0,
    "start_utc": "2026-12-01T23:14:00+00:00",
-   "end_utc": "2026-12-03T21:00:00+00:00",
+   "end_utc": "2026-12-03T10:00:00+00:00",
    "reason": "Short-term planned outage"
   },
   {
@@ -5881,6 +5847,22 @@
    "reason": "Short-term planned outage"
   },
   {
+   "mrid": "pd5YkMQJJldgMfeuLc2lig",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Kozienice 1",
+   "unit": "Kozienice 1 B7",
+   "fuel": "유연탄",
+   "nominal_mw": 203.0,
+   "avail_min_mw": 0.0,
+   "unavail_mw": 203.0,
+   "start_utc": "2026-12-04T23:01:00+00:00",
+   "end_utc": "2026-12-06T21:00:00+00:00",
+   "reason": "Short-term planned outage"
+  },
+  {
    "mrid": "l1zi6hrWxbHLuUv3nyLhjA",
    "rev": 3,
    "status": null,
@@ -5897,35 +5879,19 @@
    "reason": "Long-term planned overhaul"
   },
   {
-   "mrid": "UE2nqAzjdV1eO5ssuQRCMQ",
+   "mrid": "O8_3FNuKc3DFD_wRbKg5Zw",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
-   "plant": "Opole",
-   "unit": "Opole B2",
-   "fuel": "유연탄",
-   "nominal_mw": 358.0,
-   "avail_min_mw": 168.0,
-   "unavail_mw": 190.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T05:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "YMpY-lrHeFYL9fPppdELdg",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Opole",
-   "unit": "Opole B2",
-   "fuel": "유연탄",
-   "nominal_mw": 358.0,
-   "avail_min_mw": 168.0,
-   "unavail_mw": 190.0,
-   "start_utc": "2026-12-02T22:00:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
+   "plant": "Pątnów 2",
+   "unit": "Pątnów 2 B9",
+   "fuel": "갈탄",
+   "nominal_mw": 441.0,
+   "avail_min_mw": 248.0,
+   "unavail_mw": 193.0,
+   "start_utc": "2026-12-04T02:45:00+00:00",
+   "end_utc": "2026-12-04T04:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -5961,29 +5927,45 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "PQNltywgOaQT8_NivD0dog",
+   "mrid": "UqwPgZ3R42V1yDg-tB4gYg",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
    "plant": "Opole",
-   "unit": "Opole B2",
+   "unit": "Opole B3",
    "fuel": "유연탄",
    "nominal_mw": 358.0,
    "avail_min_mw": 168.0,
    "unavail_mw": 190.0,
-   "start_utc": "2026-12-03T23:00:00+00:00",
-   "end_utc": "2026-12-04T05:00:00+00:00",
+   "start_utc": "2026-12-03T22:00:00+00:00",
+   "end_utc": "2026-12-03T23:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "k84f_LbuwqUgHCgNwWzUjQ",
+   "mrid": "oPgrlS-wAQSPNGFcNZzicw",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
    "plant": "Opole",
-   "unit": "Opole B2",
+   "unit": "Opole B3",
+   "fuel": "유연탄",
+   "nominal_mw": 358.0,
+   "avail_min_mw": 168.0,
+   "unavail_mw": 190.0,
+   "start_utc": "2026-12-04T00:15:00+00:00",
+   "end_utc": "2026-12-04T05:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "WAJp712sTNwzBb9C1_hjcQ",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Opole",
+   "unit": "Opole B3",
    "fuel": "유연탄",
    "nominal_mw": 358.0,
    "avail_min_mw": 168.0,
@@ -5993,35 +5975,99 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "HGKyl1bYCw8TbU5tncqlfA",
+   "mrid": "mr6QkLuorocSqaBwsY7D6g",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
    "plant": "Opole",
-   "unit": "Opole B4",
+   "unit": "Opole B3",
    "fuel": "유연탄",
-   "nominal_mw": 355.0,
+   "nominal_mw": 358.0,
    "avail_min_mw": 168.0,
-   "unavail_mw": 187.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T05:00:00+00:00",
+   "unavail_mw": 190.0,
+   "start_utc": "2026-12-04T23:00:00+00:00",
+   "end_utc": "2026-12-05T05:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "-e2qRPIXJ2g6aWfXlgtGfg",
+   "mrid": "3qa2fNRGXUwzNpcfowK25Q",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
    "plant": "Opole",
-   "unit": "Opole B4",
+   "unit": "Opole B3",
    "fuel": "유연탄",
-   "nominal_mw": 355.0,
+   "nominal_mw": 358.0,
    "avail_min_mw": 168.0,
-   "unavail_mw": 187.0,
-   "start_utc": "2026-12-02T22:00:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
+   "unavail_mw": 190.0,
+   "start_utc": "2026-12-05T22:00:00+00:00",
+   "end_utc": "2026-12-05T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "b0FvF91lrVUzCFT6sDjSqQ",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Opole",
+   "unit": "Opole B1",
+   "fuel": "유연탄",
+   "nominal_mw": 357.0,
+   "avail_min_mw": 168.0,
+   "unavail_mw": 189.0,
+   "start_utc": "2026-12-04T00:15:00+00:00",
+   "end_utc": "2026-12-04T05:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "urbAGK844BO6WR5wotIn1A",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Opole",
+   "unit": "Opole B1",
+   "fuel": "유연탄",
+   "nominal_mw": 357.0,
+   "avail_min_mw": 168.0,
+   "unavail_mw": 189.0,
+   "start_utc": "2026-12-04T22:00:00+00:00",
+   "end_utc": "2026-12-04T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "vspQKit2Ff6b90yKKGldRw",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Opole",
+   "unit": "Opole B1",
+   "fuel": "유연탄",
+   "nominal_mw": 357.0,
+   "avail_min_mw": 168.0,
+   "unavail_mw": 189.0,
+   "start_utc": "2026-12-04T23:00:00+00:00",
+   "end_utc": "2026-12-05T05:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "v1jk2Mqz8htCy2uI8MrgFw",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Opole",
+   "unit": "Opole B1",
+   "fuel": "유연탄",
+   "nominal_mw": 357.0,
+   "avail_min_mw": 168.0,
+   "unavail_mw": 189.0,
+   "start_utc": "2026-12-05T22:00:00+00:00",
+   "end_utc": "2026-12-06T05:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -6089,36 +6135,52 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "H3fwy0IHTpidk1FukuZAKg",
-   "rev": 2,
+   "mrid": "JGwqZmh0bKyGbghBq7FJyw",
+   "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B11",
-   "fuel": "갈탄",
-   "nominal_mw": 444.0,
-   "avail_min_mw": 257.0,
+   "plant": "Opole",
+   "unit": "Opole B4",
+   "fuel": "유연탄",
+   "nominal_mw": 355.0,
+   "avail_min_mw": 168.0,
    "unavail_mw": 187.0,
-   "start_utc": "2026-12-02T04:00:00+00:00",
-   "end_utc": "2026-12-02T04:15:00+00:00",
+   "start_utc": "2026-12-04T23:00:00+00:00",
+   "end_utc": "2026-12-05T05:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "RwEN2JWzdDs4mBc1615iHg",
-   "rev": 2,
+   "mrid": "uEXtgGxWI4xgGC2u3OM5Ig",
+   "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B11",
-   "fuel": "갈탄",
-   "nominal_mw": 444.0,
-   "avail_min_mw": 257.0,
+   "plant": "Opole",
+   "unit": "Opole B4",
+   "fuel": "유연탄",
+   "nominal_mw": 355.0,
+   "avail_min_mw": 168.0,
    "unavail_mw": 187.0,
-   "start_utc": "2026-12-02T21:30:00+00:00",
-   "end_utc": "2026-12-02T21:45:00+00:00",
+   "start_utc": "2026-12-05T22:00:00+00:00",
+   "end_utc": "2026-12-05T23:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "nM5Rqhf15Xv__lRRXBVS_A",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Żarnowiec",
+   "unit": "ESP Żarnowiec H2",
+   "fuel": "양수",
+   "nominal_mw": 178.5,
+   "avail_min_mw": 0.0,
+   "unavail_mw": 178.5,
+   "start_utc": "2026-12-05T05:01:00+00:00",
+   "end_utc": "2026-12-05T17:00:00+00:00",
+   "reason": "Short-term planned outage"
   },
   {
    "mrid": "SuyScg3fgB5uUPMJmq7b-g",
@@ -6153,6 +6215,54 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
+   "mrid": "mJlZDYJ-zu_al-W9qJXHcA",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B11",
+   "fuel": "갈탄",
+   "nominal_mw": 444.0,
+   "avail_min_mw": 267.0,
+   "unavail_mw": 177.0,
+   "start_utc": "2026-12-04T04:30:00+00:00",
+   "end_utc": "2026-12-04T04:45:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "NRnO2oqnsFKPNT02nN9wWg",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B11",
+   "fuel": "갈탄",
+   "nominal_mw": 444.0,
+   "avail_min_mw": 267.0,
+   "unavail_mw": 177.0,
+   "start_utc": "2026-12-04T22:30:00+00:00",
+   "end_utc": "2026-12-04T22:45:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "cn7YMRbs8sDZiwhHZ_75dA",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "고장",
+   "plant": "Opole",
+   "unit": "Opole B1",
+   "fuel": "유연탄",
+   "nominal_mw": 357.0,
+   "avail_min_mw": 200.0,
+   "unavail_mw": 157.0,
+   "start_utc": "2026-12-04T05:30:00+00:00",
+   "end_utc": "2026-12-04T08:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
    "mrid": "_jYZXnPzFiC4wqePIx1Bog",
    "rev": 1,
    "status": null,
@@ -6170,7 +6280,7 @@
   },
   {
    "mrid": "13WoK953VtwV2KOXzmprJw",
-   "rev": 3,
+   "rev": 4,
    "status": null,
    "doc": "A80",
    "type": "계획",
@@ -6181,7 +6291,7 @@
    "avail_min_mw": 0.0,
    "unavail_mw": 139.1,
    "start_utc": "2026-10-02T22:00:00+00:00",
-   "end_utc": "2026-12-15T23:00:00+00:00",
+   "end_utc": "2027-01-12T23:00:00+00:00",
    "reason": "Short-term planned outage"
   },
   {
@@ -6249,38 +6359,6 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "WSYyW1r11WR13NXGDX6Zqg",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B06",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 103.0,
-   "unavail_mw": 133.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T04:30:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "Fw4ntJRn6IlAuxakIH-zBA",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B06",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 103.0,
-   "unavail_mw": 133.0,
-   "start_utc": "2026-12-02T20:30:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
    "mrid": "SFuuWOZv9qmKuWb3_Fvq5A",
    "rev": 2,
    "status": null,
@@ -6345,6 +6423,38 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
+   "mrid": "e2hl7ofL09PW3RmFfw_Niw",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B06",
+   "fuel": "갈탄",
+   "nominal_mw": 236.0,
+   "avail_min_mw": 103.0,
+   "unavail_mw": 133.0,
+   "start_utc": "2026-12-03T23:00:00+00:00",
+   "end_utc": "2026-12-04T04:15:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "XYYvBjgXnL7GB-nzxEZsjg",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B05",
+   "fuel": "갈탄",
+   "nominal_mw": 236.0,
+   "avail_min_mw": 103.0,
+   "unavail_mw": 133.0,
+   "start_utc": "2026-12-03T23:00:00+00:00",
+   "end_utc": "2026-12-04T04:15:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
    "mrid": "oB9VIrzrrG44Yd7h9wTqPA",
    "rev": 1,
    "status": null,
@@ -6358,22 +6468,6 @@
    "unavail_mw": 132.0,
    "start_utc": "2026-12-03T00:15:00+00:00",
    "end_utc": "2026-12-03T04:45:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "u6ZiG2aXlh10k6f8gGNpZQ",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "고장",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 490.0,
-   "unavail_mw": 130.0,
-   "start_utc": "2026-12-02T11:00:00+00:00",
-   "end_utc": "2026-12-02T14:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -6393,71 +6487,7 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "aWS2KEbOrL4UIVQ_BnzPSQ",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "고장",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 495.0,
-   "unavail_mw": 125.0,
-   "start_utc": "2026-12-02T10:00:00+00:00",
-   "end_utc": "2026-12-02T11:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "vOhAWnvz0Hr724Vj5RTMPw",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B05",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 112.0,
-   "unavail_mw": 124.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T04:30:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "zX9buTu9eIUZp3iq8jVb8w",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B05",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 112.0,
-   "unavail_mw": 124.0,
-   "start_utc": "2026-12-02T09:45:00+00:00",
-   "end_utc": "2026-12-02T11:45:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "7cXJH4NMjJYDPfcLR9qUJA",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B05",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 112.0,
-   "unavail_mw": 124.0,
-   "start_utc": "2026-12-02T20:30:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "ofYMs33Pjjcxr2VZIwRayw",
+   "mrid": "41vgOb8wSO21_z7vsPRi5Q",
    "rev": 1,
    "status": null,
    "doc": "A80",
@@ -6468,24 +6498,8 @@
    "nominal_mw": 620.0,
    "avail_min_mw": 500.0,
    "unavail_mw": 120.0,
-   "start_utc": "2026-12-02T02:00:00+00:00",
-   "end_utc": "2026-12-02T04:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "V7t5kuOVVY7mlmUmLosr-Q",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 500.0,
-   "unavail_mw": 120.0,
-   "start_utc": "2026-12-02T08:00:00+00:00",
-   "end_utc": "2026-12-02T10:00:00+00:00",
+   "start_utc": "2026-12-05T11:00:00+00:00",
+   "end_utc": "2026-12-05T14:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -6505,38 +6519,6 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "LzTVsdUnvFRvwk9OSveJnA",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B11",
-   "fuel": "갈탄",
-   "nominal_mw": 444.0,
-   "avail_min_mw": 327.0,
-   "unavail_mw": 117.0,
-   "start_utc": "2026-12-02T04:15:00+00:00",
-   "end_utc": "2026-12-02T04:30:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "C716FZEV3sNLUhIAwlTarw",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B11",
-   "fuel": "갈탄",
-   "nominal_mw": 444.0,
-   "avail_min_mw": 327.0,
-   "unavail_mw": 117.0,
-   "start_utc": "2026-12-02T21:15:00+00:00",
-   "end_utc": "2026-12-02T21:30:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
    "mrid": "oY9vpuVZiUg6V0smnIfGLQ",
    "rev": 1,
    "status": null,
@@ -6553,7 +6535,7 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "2SPKZL05rokHuKSmyZwtGQ",
+   "mrid": "HgC6DPc1-8gsf4TLKthCmw",
    "rev": 1,
    "status": null,
    "doc": "A80",
@@ -6564,12 +6546,12 @@
    "nominal_mw": 620.0,
    "avail_min_mw": 505.0,
    "unavail_mw": 115.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T02:00:00+00:00",
+   "start_utc": "2026-12-04T23:00:00+00:00",
+   "end_utc": "2026-12-05T09:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "ACNW5ndPe_X7gwmIxn45jg",
+   "mrid": "eA0XSL7IJCDp___Eh9UyJg",
    "rev": 1,
    "status": null,
    "doc": "A80",
@@ -6580,28 +6562,12 @@
    "nominal_mw": 620.0,
    "avail_min_mw": 505.0,
    "unavail_mw": 115.0,
-   "start_utc": "2026-12-02T04:00:00+00:00",
-   "end_utc": "2026-12-02T08:00:00+00:00",
+   "start_utc": "2026-12-05T10:00:00+00:00",
+   "end_utc": "2026-12-05T11:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "Izg6uicMuQGBDC6hbp0H5w",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 505.0,
-   "unavail_mw": 115.0,
-   "start_utc": "2026-12-03T10:00:00+00:00",
-   "end_utc": "2026-12-03T19:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "nqfFkXDma3ntCAv40j7wFw",
+   "mrid": "ypvpFKtgU8FpbOR45GhvHA",
    "rev": 1,
    "status": null,
    "doc": "A80",
@@ -6612,24 +6578,8 @@
    "nominal_mw": 620.0,
    "avail_min_mw": 505.0,
    "unavail_mw": 115.0,
-   "start_utc": "2026-12-04T10:00:00+00:00",
-   "end_utc": "2026-12-04T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "gIyD_X9GW2h_ElzWc-1_lw",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B06",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 123.0,
-   "unavail_mw": 113.0,
-   "start_utc": "2026-12-02T20:15:00+00:00",
-   "end_utc": "2026-12-02T20:30:00+00:00",
+   "start_utc": "2026-12-05T14:00:00+00:00",
+   "end_utc": "2026-12-05T17:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -6681,6 +6631,38 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
+   "mrid": "oYrkAAIZkirU6FBfOKPAMw",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B05",
+   "fuel": "갈탄",
+   "nominal_mw": 236.0,
+   "avail_min_mw": 123.0,
+   "unavail_mw": 113.0,
+   "start_utc": "2026-12-04T22:45:00+00:00",
+   "end_utc": "2026-12-04T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "o65yt3gFVgI4rs_lohlGuA",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B06",
+   "fuel": "갈탄",
+   "nominal_mw": 236.0,
+   "avail_min_mw": 123.0,
+   "unavail_mw": 113.0,
+   "start_utc": "2026-12-04T22:45:00+00:00",
+   "end_utc": "2026-12-04T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
    "mrid": "3LPWxlcPzbTxdYC5aFCz1w",
    "rev": 1,
    "status": null,
@@ -6695,54 +6677,6 @@
    "start_utc": "2027-06-30T22:01:00+00:00",
    "end_utc": "2027-07-30T22:00:00+00:00",
    "reason": "Short-term planned outage"
-  },
-  {
-   "mrid": "nzEZS4PmIm2dYhDuQ2DLTg",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B04",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 124.0,
-   "unavail_mw": 112.0,
-   "start_utc": "2026-12-01T23:00:00+00:00",
-   "end_utc": "2026-12-02T05:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "VBRGxR6L50xWNpFilizBAA",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B04",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 124.0,
-   "unavail_mw": 112.0,
-   "start_utc": "2026-12-02T09:30:00+00:00",
-   "end_utc": "2026-12-02T12:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "hr75ktQpuXWFAld0I1jL5Q",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B04",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 124.0,
-   "unavail_mw": 112.0,
-   "start_utc": "2026-12-02T20:15:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
    "mrid": "xIlChTJT2jA26ZWF-65q_g",
@@ -6777,55 +6711,71 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "nsK6Dk9BYgYtc2UV24mlSQ",
+   "mrid": "0bV91PwjFYEfqk3Ch0YiMg",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 510.0,
-   "unavail_mw": 110.0,
-   "start_utc": "2026-12-03T05:00:00+00:00",
-   "end_utc": "2026-12-03T10:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "-Yf-OJQPS4shd35LzTETIQ",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 510.0,
-   "unavail_mw": 110.0,
-   "start_utc": "2026-12-03T19:00:00+00:00",
-   "end_utc": "2026-12-03T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "oGrAr8YVeIcyrhI11K7GLw",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 510.0,
-   "unavail_mw": 110.0,
+   "plant": "Turów",
+   "unit": "Turów B04",
+   "fuel": "갈탄",
+   "nominal_mw": 236.0,
+   "avail_min_mw": 124.0,
+   "unavail_mw": 112.0,
    "start_utc": "2026-12-03T23:00:00+00:00",
-   "end_utc": "2026-12-04T10:00:00+00:00",
+   "end_utc": "2026-12-04T04:15:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "M6KoHNEpiz1lvRxTqRQO0g",
+   "mrid": "yObR6plK2-Ly1cbLlCnXUg",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B04",
+   "fuel": "갈탄",
+   "nominal_mw": 236.0,
+   "avail_min_mw": 124.0,
+   "unavail_mw": 112.0,
+   "start_utc": "2026-12-04T22:45:00+00:00",
+   "end_utc": "2026-12-04T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "NEouEqy3Fx8o5p_JGJTaoQ",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Płock",
+   "unit": "Płock B01",
+   "fuel": "가스",
+   "nominal_mw": 620.0,
+   "avail_min_mw": 510.0,
+   "unavail_mw": 110.0,
+   "start_utc": "2026-12-05T09:00:00+00:00",
+   "end_utc": "2026-12-05T10:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "X_kLA-K3RWI_oTuk6htzVg",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Płock",
+   "unit": "Płock B01",
+   "fuel": "가스",
+   "nominal_mw": 620.0,
+   "avail_min_mw": 510.0,
+   "unavail_mw": 110.0,
+   "start_utc": "2026-12-05T17:00:00+00:00",
+   "end_utc": "2026-12-05T23:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "Y85Hm9ngRnlshKNOGHBzfg",
    "rev": 1,
    "status": null,
    "doc": "A80",
@@ -6836,8 +6786,8 @@
    "nominal_mw": 620.0,
    "avail_min_mw": 510.0,
    "unavail_mw": 110.0,
-   "start_utc": "2026-12-02T14:00:00+00:00",
-   "end_utc": "2026-12-02T17:00:00+00:00",
+   "start_utc": "2026-12-03T05:00:00+00:00",
+   "end_utc": "2026-12-03T06:00:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
@@ -6921,6 +6871,38 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
+   "mrid": "xRRX1goh7Enc3ADV8k2T9Q",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B11",
+   "fuel": "갈탄",
+   "nominal_mw": 444.0,
+   "avail_min_mw": 337.0,
+   "unavail_mw": 107.0,
+   "start_utc": "2026-12-04T04:45:00+00:00",
+   "end_utc": "2026-12-04T05:00:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
+   "mrid": "YoDZx5wqGHIj9EBSgBtOJw",
+   "rev": 1,
+   "status": null,
+   "doc": "A80",
+   "type": "계획",
+   "plant": "Turów",
+   "unit": "Turów B11",
+   "fuel": "갈탄",
+   "nominal_mw": 444.0,
+   "avail_min_mw": 337.0,
+   "unavail_mw": 107.0,
+   "start_utc": "2026-12-04T22:15:00+00:00",
+   "end_utc": "2026-12-04T22:30:00+00:00",
+   "reason": "Non-usable capacity due to power plant equipment failure"
+  },
+  {
    "mrid": "a5XYYp0HalmA5qVTnKWijQ",
    "rev": 1,
    "status": null,
@@ -7001,22 +6983,6 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "rXWI-jicIWxZH_EjONdufg",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "고장",
-   "plant": "Płock",
-   "unit": "Płock B01",
-   "fuel": "가스",
-   "nominal_mw": 620.0,
-   "avail_min_mw": 515.0,
-   "unavail_mw": 105.0,
-   "start_utc": "2026-12-02T17:00:00+00:00",
-   "end_utc": "2026-12-02T23:00:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
    "mrid": "qafEbQWiVpOkSyat7rxNWQ",
    "rev": 1,
    "status": null,
@@ -7047,54 +7013,6 @@
    "start_utc": "2027-06-05T00:01:00+00:00",
    "end_utc": "2027-07-06T14:00:00+00:00",
    "reason": "Medium-term planned overhaul"
-  },
-  {
-   "mrid": "gOlpGoolKVP6jCleaJhEKA",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B06",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 132.0,
-   "unavail_mw": 104.0,
-   "start_utc": "2026-12-02T04:30:00+00:00",
-   "end_utc": "2026-12-02T04:45:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "8DNVQc5ihibZ6lUYthQmww",
-   "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B06",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 132.0,
-   "unavail_mw": 104.0,
-   "start_utc": "2026-12-02T09:45:00+00:00",
-   "end_utc": "2026-12-02T12:15:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "5VAKeid0YTErz62c98ZjBQ",
-   "rev": 2,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B05",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 132.0,
-   "unavail_mw": 104.0,
-   "start_utc": "2026-12-02T20:15:00+00:00",
-   "end_utc": "2026-12-02T20:30:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
    "mrid": "k9jHPThkqv_e8QUMEXLzdg",
@@ -7129,24 +7047,8 @@
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "HAUIEsmhdK0QGMDn6lSQnQ",
+   "mrid": "cs1lc_dE_hWVLdSqTAmdLA",
    "rev": 1,
-   "status": null,
-   "doc": "A80",
-   "type": "계획",
-   "plant": "Turów",
-   "unit": "Turów B04",
-   "fuel": "갈탄",
-   "nominal_mw": 236.0,
-   "avail_min_mw": 133.0,
-   "unavail_mw": 103.0,
-   "start_utc": "2026-12-02T05:00:00+00:00",
-   "end_utc": "2026-12-02T05:15:00+00:00",
-   "reason": "Non-usable capacity due to power plant equipment failure"
-  },
-  {
-   "mrid": "a_QUwSeoXXs8ELvxSe7Fcw",
-   "rev": 2,
    "status": null,
    "doc": "A80",
    "type": "계획",
@@ -7154,26 +7056,26 @@
    "unit": "Turów B05",
    "fuel": "갈탄",
    "nominal_mw": 236.0,
-   "avail_min_mw": 133.0,
-   "unavail_mw": 103.0,
-   "start_utc": "2026-12-02T09:30:00+00:00",
-   "end_utc": "2026-12-02T09:45:00+00:00",
+   "avail_min_mw": 132.0,
+   "unavail_mw": 104.0,
+   "start_utc": "2026-12-04T04:15:00+00:00",
+   "end_utc": "2026-12-04T04:30:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
-   "mrid": "1e08PA0qFM0IB1JOO0ifLg",
+   "mrid": "aSTt-dzTwuRZr-6xHFZYCw",
    "rev": 1,
    "status": null,
    "doc": "A80",
    "type": "계획",
    "plant": "Turów",
-   "unit": "Turów B04",
+   "unit": "Turów B06",
    "fuel": "갈탄",
    "nominal_mw": 236.0,
-   "avail_min_mw": 133.0,
-   "unavail_mw": 103.0,
-   "start_utc": "2026-12-02T12:00:00+00:00",
-   "end_utc": "2026-12-02T12:15:00+00:00",
+   "avail_min_mw": 132.0,
+   "unavail_mw": 104.0,
+   "start_utc": "2026-12-04T04:15:00+00:00",
+   "end_utc": "2026-12-04T04:30:00+00:00",
    "reason": "Non-usable capacity due to power plant equipment failure"
   },
   {
