@@ -1,6 +1,7 @@
 {
- "generated": "2026-12-04 06:37 UTC",
+ "generated": "2026-12-05 00:47 UTC",
  "eua": {
+  "2026-12-04": 84.05,
   "2026-12-03": 83.92,
   "2026-12-01": 83.01,
   "2026-11-30": 85.25,
@@ -3657,6 +3658,10 @@
     {
      "period": "2026-10",
      "value": 28.5
+    },
+    {
+     "period": "2026-11",
+     "value": 28.37
     }
    ]
   },
@@ -6392,6 +6397,10 @@
     {
      "period": "2026-10",
      "value": 152.3
+    },
+    {
+     "period": "2026-11",
+     "value": 146.4
     }
    ]
   },
@@ -8455,6 +8464,10 @@
     {
      "period": "2026-10",
      "value": 100.0
+    },
+    {
+     "period": "2026-11",
+     "value": 100.8
     }
    ]
   },
@@ -11670,6 +11683,10 @@
     {
      "period": "2026-10",
      "value": 2.96
+    },
+    {
+     "period": "2026-11",
+     "value": 2.94
     }
    ]
   },
@@ -14068,7 +14085,11 @@
     },
     {
      "period": "2026-10",
-     "value": 16.59
+     "value": 16.2
+    },
+    {
+     "period": "2026-11",
+     "value": 16.66
     }
    ]
   },
@@ -14368,7 +14389,8 @@
    "2026-11-30": 4.474,
    "2026-12-01": 4.4425,
    "2026-12-02": 4.4228,
-   "2026-12-03": 4.4325
+   "2026-12-03": 4.4325,
+   "2026-12-04": 4.449
   },
   "KRW": {
    "2025-12-22": 1738.72,
@@ -14613,7 +14635,8 @@
    "2026-11-30": 1449.87,
    "2026-12-01": 1447.85,
    "2026-12-02": 1441.01,
-   "2026-12-03": 1430.79
+   "2026-12-03": 1430.79,
+   "2026-12-04": 1425.57
   },
   "USD": {
    "2025-12-22": 1.1745,
@@ -14858,7 +14881,8 @@
    "2026-11-30": 1.0894,
    "2026-12-01": 1.0907,
    "2026-12-02": 1.0856,
-   "2026-12-03": 1.0827
+   "2026-12-03": 1.0827,
+   "2026-12-04": 1.0801
   }
  },
  "units": {
@@ -14876,7 +14900,7 @@
   {
    "item": "EUA emission-spot-primary-market-auction-report-2026-data.xlsx",
    "ok": true,
-   "note": "207일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용207 제외0"
+   "note": "208일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용208 제외0"
   },
   {
    "item": "브렌트 EIA",
@@ -14886,32 +14910,32 @@
   {
    "item": "월평균 fuel_monthly",
    "ok": true,
-   "note": "계열 ['WB_TTF_EU', 'WB_COAL_AU', 'WB_COAL_ZA', 'WB_HH_US', 'WB_LNG_JP', 'EUA_EUA_EEXauc'] · 최신 {'WB_TTF_EU': '2026-10', 'WB_COAL_AU': '2026-10', 'WB_COAL_ZA': '2026-10', 'WB_HH_US': '2026-10', 'WB_LNG_JP': '2026-10', 'EUA_EUA_EEXauc': '2026-11'}"
+   "note": "계열 ['WB_TTF_EU', 'WB_COAL_AU', 'WB_COAL_ZA', 'WB_HH_US', 'WB_LNG_JP', 'EUA_EUA_EEXauc'] · 최신 {'WB_TTF_EU': '2026-11', 'WB_COAL_AU': '2026-11', 'WB_COAL_ZA': '2026-11', 'WB_HH_US': '2026-11', 'WB_LNG_JP': '2026-11', 'EUA_EUA_EEXauc': '2026-11'}"
   },
   {
    "item": "환율 ECB",
    "ok": true,
-   "note": "PLN 243일 · KRW 243일 · USD 243일"
+   "note": "PLN 244일 · KRW 244일 · USD 244일"
   },
   {
    "item": "TGE gas_rdn",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   },
   {
    "item": "TGE power_rdn",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   },
   {
    "item": "TGE power_otf",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   },
   {
    "item": "TGE gas_otf",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   }
  ]
 }
