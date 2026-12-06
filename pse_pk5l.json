@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T14:38:30+00:00",
+ "fetched_utc": "2026-12-06T14:38:10+00:00",
  "source": "PSE raporty.pse.pl API unav-pk5l (Plan Koordynacyjny 5-letni, Remonty)",
  "reason_codes": {
   "RK": "대정비",
@@ -7,7 +7,7 @@
   "RB": "일상 정비",
   "RA": "긴급 정비"
  },
- "rows_total": 186,
+ "rows_total": 191,
  "y2027": [
   {
    "plant": "Pątnów 2",
@@ -1823,8 +1823,8 @@
    "reason_ko": "긴급 정비",
    "state": "AK",
    "start": "2026-12-03 16:38:00",
-   "end": "2026-12-07 00:00:00",
-   "published": "2026-12-03 17:01:13.999"
+   "end": "2026-12-06 18:00:00",
+   "published": "2026-12-06 12:31:14.592"
   },
   {
    "plant": "Rybnik",
@@ -1889,8 +1889,8 @@
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-04 00:07:00",
-   "end": "2026-12-12 00:00:00",
-   "published": "2026-12-04 00:15:23.505"
+   "end": "2026-12-06 11:00:00",
+   "published": "2026-12-06 11:01:14.819"
   },
   {
    "plant": "Jaworzno 3",
@@ -1977,8 +1977,8 @@
    "reason_ko": "WE",
    "state": "AK",
    "start": "2026-12-05 00:00:00",
-   "end": "2026-12-07 23:00:00",
-   "published": "2026-12-04 11:11:17.968"
+   "end": "2026-12-07 00:00:00",
+   "published": "2026-12-05 16:24:12.430"
   },
   {
    "plant": "Kozienice 1",
@@ -2087,8 +2087,8 @@
    "reason_ko": "일상 정비",
    "state": "AK",
    "start": "2026-12-05 06:01:00",
-   "end": "2026-12-05 18:00:00",
-   "published": "2026-12-03 09:15:12.587"
+   "end": "2026-12-05 16:00:00",
+   "published": "2026-12-05 16:02:20.559"
   },
   {
    "plant": "Opole",
@@ -2097,20 +2097,9 @@
    "reason": "WE",
    "reason_ko": "WE",
    "state": "AK",
-   "start": "2026-12-05 22:00:00",
+   "start": "2026-12-05 22:56:00",
    "end": "2026-12-09 00:00:00",
-   "published": "2026-12-05 10:20:12.670"
-  },
-  {
-   "plant": "Bełchatów",
-   "unit": "BEL 4-08",
-   "type": "POS",
-   "reason": "RB",
-   "reason_ko": "일상 정비",
-   "state": "AK",
-   "start": "2026-12-06 00:00:00",
-   "end": "2026-12-06 04:00:00",
-   "published": "2026-12-04 08:57:11.585"
+   "published": "2026-12-05 23:08:12.192"
   },
   {
    "plant": "Jaworzno 3",
@@ -2133,6 +2122,72 @@
    "start": "2026-12-06 00:00:00",
    "end": "2026-12-09 00:00:00",
    "published": "2026-12-05 10:31:13.740"
+  },
+  {
+   "plant": "Bełchatów",
+   "unit": "BEL 4-08",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-06 00:15:00",
+   "end": "2026-12-06 03:30:00",
+   "published": "2026-12-06 04:05:17.431"
+  },
+  {
+   "plant": "Elektrownia Gryfino",
+   "unit": "EGF_4S09",
+   "type": "POS",
+   "reason": "RB",
+   "reason_ko": "일상 정비",
+   "state": "AK",
+   "start": "2026-12-06 06:12:00",
+   "end": "2026-12-06 13:00:00",
+   "published": "2026-12-06 13:06:18.897"
+  },
+  {
+   "plant": "Połaniec",
+   "unit": "POL_4S07",
+   "type": "POS",
+   "reason": "RA",
+   "reason_ko": "긴급 정비",
+   "state": "AK",
+   "start": "2026-12-06 09:28:00",
+   "end": "2026-12-06 23:45:00",
+   "published": "2026-12-06 09:50:13.437"
+  },
+  {
+   "plant": "Kozienice 1",
+   "unit": "KOZ12S04",
+   "type": "POS",
+   "reason": "RA",
+   "reason_ko": "긴급 정비",
+   "state": "AK",
+   "start": "2026-12-07 00:00:00",
+   "end": "2026-12-07 20:00:00",
+   "published": "2026-12-06 09:23:12.158"
+  },
+  {
+   "plant": "Porąbka Żar",
+   "unit": "PZR 2-04",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-07 22:30:00",
+   "end": "2026-12-07 23:30:00",
+   "published": "2026-12-06 09:46:15.530"
+  },
+  {
+   "plant": "Opole",
+   "unit": "OPL 4-03",
+   "type": "POS",
+   "reason": "WE",
+   "reason_ko": "WE",
+   "state": "AK",
+   "start": "2026-12-08 00:00:00",
+   "end": "2026-12-09 00:00:00",
+   "published": "2026-12-05 16:53:11.443"
   },
   {
    "plant": "Połaniec",
@@ -2179,7 +2234,7 @@
   {
    "from": "2026-12-01",
    "to": "2027-01-01",
-   "rows": 40
+   "rows": 45
   },
   {
    "from": "2027-01-01",
