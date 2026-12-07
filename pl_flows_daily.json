@@ -954,8 +954,8 @@
    "DE_exp": 0.0,
    "DE_net": 39.952,
    "CZ_imp": 0.0,
-   "CZ_exp": 23.08,
-   "CZ_net": -23.08,
+   "CZ_exp": 23.081,
+   "CZ_net": -23.081,
    "SK_imp": 0.0,
    "SK_exp": 17.981,
    "SK_net": -17.981,
@@ -969,8 +969,8 @@
    "UA_exp": 1.928,
    "UA_net": -1.308,
    "total_imp": 56.504,
-   "total_exp": 42.989,
-   "total_net": 13.515
+   "total_exp": 42.99,
+   "total_net": 13.514
   }
  ]
 }

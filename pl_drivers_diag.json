@@ -2,33 +2,33 @@
   "collect": [
     {
       "item": "가격 PL",
-      "points": 32736,
-      "days": 341
+      "points": 29856,
+      "days": 311
     },
     {
       "item": "가격 DE",
-      "points": 32736,
-      "days": 341
+      "points": 32832,
+      "days": 342
     },
     {
       "item": "가격 CZ",
-      "points": 32736,
-      "days": 341
+      "points": 32832,
+      "days": 342
     },
     {
       "item": "가격 SK",
-      "points": 32640,
-      "days": 340
+      "points": 32736,
+      "days": 341
     },
     {
       "item": "가격 LT",
-      "points": 32736,
-      "days": 341
+      "points": 32832,
+      "days": 342
     },
     {
       "item": "가격 SE4",
-      "points": 32736,
-      "days": 341
+      "points": 32832,
+      "days": 342
     },
     {
       "item": "가격 UA 코드·통화",
@@ -37,85 +37,85 @@
     },
     {
       "item": "가격 UA",
-      "points": 8184,
-      "days": 341,
-      "fx_days": 348
+      "points": 8208,
+      "days": 342,
+      "fx_days": 349
     },
     {
       "item": "수요",
-      "points": 32655,
+      "points": 32708,
       "days": 340
     },
     {
       "item": "발전 wind_on",
-      "points": 32656,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 wind_off",
-      "points": 14808,
+      "points": 14861,
       "days": 154
     },
     {
       "item": "발전 solar",
-      "points": 32656,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 gas",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 hardcoal",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 lignite",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 biomass",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 hydro_ps",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 hydro_ror",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "발전 hydro_res",
-      "points": 32655,
+      "points": 32709,
       "days": 340
     },
     {
       "item": "기상예보 Warszawa",
       "hours": 720,
       "last": "2026-12-22T23:00",
-      "wind_last": "2026-12-22T19:00",
-      "temp_last": "2026-12-22T19:00"
+      "wind_last": "2026-12-22T23:00",
+      "temp_last": "2026-12-22T23:00"
     },
     {
       "item": "기상예보 Pomorze",
       "hours": 720,
       "last": "2026-12-22T23:00",
-      "wind_last": "2026-12-22T19:00",
-      "temp_last": "2026-12-22T19:00"
+      "wind_last": "2026-12-22T23:00",
+      "temp_last": "2026-12-22T23:00"
     },
     {
       "item": "기상예보 Slask",
       "hours": 720,
       "last": "2026-12-22T23:00",
-      "wind_last": "2026-12-22T19:00",
-      "temp_last": "2026-12-22T19:00"
+      "wind_last": "2026-12-22T23:00",
+      "temp_last": "2026-12-22T23:00"
     },
     {
       "item": "기상",
