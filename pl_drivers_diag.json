@@ -43,83 +43,83 @@
     },
     {
       "item": "수요",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 wind_on",
-      "points": 32636,
+      "points": 32656,
       "days": 340
     },
     {
       "item": "발전 wind_off",
-      "points": 14788,
+      "points": 14808,
       "days": 154
     },
     {
       "item": "발전 solar",
-      "points": 32636,
+      "points": 32656,
       "days": 340
     },
     {
       "item": "발전 gas",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 hardcoal",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 lignite",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 biomass",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 hydro_ps",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 hydro_ror",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "발전 hydro_res",
-      "points": 32636,
+      "points": 32655,
       "days": 340
     },
     {
       "item": "기상예보 Warszawa",
       "hours": 720,
       "last": "2026-12-22T23:00",
-      "wind_last": "2026-12-22T13:00",
+      "wind_last": "2026-12-22T19:00",
       "temp_last": "2026-12-22T19:00"
     },
     {
       "item": "기상예보 Pomorze",
       "hours": 720,
       "last": "2026-12-22T23:00",
-      "wind_last": "2026-12-22T13:00",
+      "wind_last": "2026-12-22T19:00",
       "temp_last": "2026-12-22T19:00"
     },
     {
       "item": "기상예보 Slask",
       "hours": 720,
       "last": "2026-12-22T23:00",
-      "wind_last": "2026-12-22T13:00",
+      "wind_last": "2026-12-22T19:00",
       "temp_last": "2026-12-22T19:00"
     },
     {
       "item": "기상",
-      "days": 14,
+      "days": 340,
       "forecast_days": 16
     }
   ],
@@ -167,8 +167,8 @@
     },
     "load": {
       "base": 17980.09837659226,
-      "spike": 20552.492944359758,
-      "chg_pct": 14.306899294368813
+      "spike": 20552.48504293699,
+      "chg_pct": 14.306855348987636
     },
     "wind": {
       "base": 3076.7207709821428,
@@ -182,8 +182,8 @@
     },
     "resload": {
       "base": 12260.200396354167,
-      "spike": 16397.258850609756,
-      "chg_pct": 33.74380777239034
+      "spike": 16397.25094918699,
+      "chg_pct": 33.74374332464471
     },
     "gas": {
       "base": 1722.495698422619,
@@ -196,19 +196,19 @@
       "chg_pct": 26.2918515244603
     },
     "temp": {
-      "base": null,
-      "spike": -1.3427579365079365,
-      "chg_pct": null
+      "base": 13.120783730158731,
+      "spike": 2.5888550135501354,
+      "chg_pct": -80.26905201097453
     },
     "wind100": {
-      "base": null,
-      "spike": 20.91845238095238,
-      "chg_pct": null
+      "base": 20.5140873015873,
+      "spike": 20.066056910569106,
+      "chg_pct": -2.1840132803935486
     },
     "rad": {
-      "base": null,
-      "spike": 0.6930285714285714,
-      "chg_pct": null
+      "base": 2.900946428571429,
+      "spike": 1.0004471544715448,
+      "chg_pct": -65.51307722824046
     }
   },
   "verdict": {
@@ -218,19 +218,19 @@
     "px_spike": 252.56681402439023,
     "rise": 99.974940661295,
     "res_base_gw": 12.260200396354167,
-    "res_spike_gw": 16.397258850609756,
+    "res_spike_gw": 16.39725094918699,
     "fit_simple": {
       "per_gw": 13.712889773247861,
       "r2": 0.7678159259675315,
-      "explained": 56.731026568690076
+      "explained": 56.730918217350634
     },
     "fit_trend": {
       "per_gw": 14.339709645459052,
       "per_day": -0.3315300468144569,
       "r2": 0.7875088193657546,
-      "explained_res": 59.324217020316794,
+      "explained_res": 59.32410371620854,
       "explained_trend": -16.07920727050116,
-      "unexplained": 56.72993091147936
+      "unexplained": 56.73004421558761
     },
     "pl_vs_de": "지역 공통(독일도 비슷하게 상승)"
   }
