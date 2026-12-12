@@ -1,6 +1,7 @@
 {
- "generated": "2026-12-11 09:15 UTC",
+ "generated": "2026-12-12 09:42 UTC",
  "eua": {
+  "2026-12-11": 81.04,
   "2026-12-10": 81.81,
   "2026-12-09": 81.72,
   "2026-12-08": 83.37,
@@ -14403,7 +14404,8 @@
    "2026-12-07": 4.43,
    "2026-12-08": 4.4483,
    "2026-12-09": 4.4498,
-   "2026-12-10": 4.4595
+   "2026-12-10": 4.4595,
+   "2026-12-11": 4.4675
   },
   "KRW": {
    "2025-12-22": 1738.72,
@@ -14653,7 +14655,8 @@
    "2026-12-07": 1425.84,
    "2026-12-08": 1430.54,
    "2026-12-09": 1435.52,
-   "2026-12-10": 1435.29
+   "2026-12-10": 1435.29,
+   "2026-12-11": 1434.19
   },
   "USD": {
    "2025-12-22": 1.1745,
@@ -14903,7 +14906,8 @@
    "2026-12-07": 1.0865,
    "2026-12-08": 1.0846,
    "2026-12-09": 1.088,
-   "2026-12-10": 1.0855
+   "2026-12-10": 1.0855,
+   "2026-12-11": 1.082
   }
  },
  "units": {
@@ -14921,7 +14925,7 @@
   {
    "item": "EUA emission-spot-primary-market-auction-report-2026-data.xlsx",
    "ok": true,
-   "note": "212일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용212 제외0"
+   "note": "213일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용213 제외0"
   },
   {
    "item": "브렌트 EIA",
@@ -14936,27 +14940,27 @@
   {
    "item": "환율 ECB",
    "ok": true,
-   "note": "PLN 248일 · KRW 248일 · USD 248일"
+   "note": "PLN 249일 · KRW 249일 · USD 249일"
   },
   {
    "item": "TGE gas_rdn",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   },
   {
    "item": "TGE power_rdn",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   },
   {
    "item": "TGE power_otf",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   },
   {
    "item": "TGE gas_otf",
    "ok": false,
-   "note": "ConnectionError"
+   "note": "ReadTimeout"
   }
  ]
 }
