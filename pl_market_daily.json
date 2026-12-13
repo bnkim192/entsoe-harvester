@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 09:42 UTC",
+ "generated": "2026-12-13 07:42 UTC",
  "eua": {
   "2026-12-11": 81.04,
   "2026-12-10": 81.81,
@@ -14945,22 +14945,22 @@
   {
    "item": "TGE gas_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE gas_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   }
  ]
 }
