@@ -2,8 +2,8 @@
   "collect": [
     {
       "item": "가격 PL",
-      "points": 33312,
-      "days": 347
+      "points": 33408,
+      "days": 348
     },
     {
       "item": "가격 DE",
@@ -12,23 +12,23 @@
     },
     {
       "item": "가격 CZ",
-      "points": 33312,
-      "days": 347
+      "points": 33408,
+      "days": 348
     },
     {
       "item": "가격 SK",
-      "points": 33216,
-      "days": 346
+      "points": 33312,
+      "days": 347
     },
     {
       "item": "가격 LT",
-      "points": 33312,
-      "days": 347
+      "points": 33408,
+      "days": 348
     },
     {
       "item": "가격 SE4",
-      "points": 33312,
-      "days": 347
+      "points": 33408,
+      "days": 348
     },
     {
       "item": "가격 UA 코드·통화",
@@ -37,63 +37,63 @@
     },
     {
       "item": "가격 UA",
-      "points": 8256,
-      "days": 344,
-      "fx_days": 351
+      "points": 8280,
+      "days": 345,
+      "fx_days": 355
     },
     {
       "item": "수요",
-      "points": 33243,
+      "points": 33295,
       "days": 346
     },
     {
       "item": "발전 wind_on",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 wind_off",
-      "points": 15396,
+      "points": 15448,
       "days": 160
     },
     {
       "item": "발전 solar",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 gas",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 hardcoal",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 lignite",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 biomass",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 hydro_ps",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 hydro_ror",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
       "item": "발전 hydro_res",
-      "points": 33244,
+      "points": 33296,
       "days": 346
     },
     {
