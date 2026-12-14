@@ -7,13 +7,13 @@
     },
     {
       "item": "가격 DE",
-      "points": 33408,
-      "days": 348
+      "points": 33504,
+      "days": 349
     },
     {
       "item": "가격 CZ",
-      "points": 30528,
-      "days": 318
+      "points": 33408,
+      "days": 348
     },
     {
       "item": "가격 SK",
@@ -37,63 +37,63 @@
     },
     {
       "item": "가격 UA",
-      "points": 8280,
-      "days": 345,
+      "points": 7584,
+      "days": 316,
       "fx_days": 355
     },
     {
       "item": "수요",
-      "points": 33340,
+      "points": 33354,
       "days": 347
     },
     {
       "item": "발전 wind_on",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 wind_off",
-      "points": 15493,
+      "points": 15507,
       "days": 161
     },
     {
       "item": "발전 solar",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 gas",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 hardcoal",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 lignite",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 biomass",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 hydro_ps",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 hydro_ror",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {
       "item": "발전 hydro_res",
-      "points": 33341,
+      "points": 33355,
       "days": 347
     },
     {

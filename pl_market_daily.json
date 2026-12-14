@@ -1,6 +1,7 @@
 {
- "generated": "2026-12-14 07:56 UTC",
+ "generated": "2026-12-14 11:26 UTC",
  "eua": {
+  "2026-12-14": 80.86,
   "2026-12-11": 81.04,
   "2026-12-10": 81.81,
   "2026-12-09": 81.72,
@@ -14925,7 +14926,7 @@
   {
    "item": "EUA emission-spot-primary-market-auction-report-2026-data.xlsx",
    "ok": true,
-   "note": "213일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용213 제외0"
+   "note": "214일 | EU ETS1: 날짜열1 가격열6(prices auction price €/tco2) 사용214 제외0"
   },
   {
    "item": "브렌트 EIA",
@@ -14945,22 +14946,22 @@
   {
    "item": "TGE gas_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE gas_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   }
  ]
 }
