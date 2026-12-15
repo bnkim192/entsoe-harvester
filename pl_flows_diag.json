@@ -1,15 +1,20 @@
 {
- "fetched_utc": "2026-12-14T11:31:18+00:00",
+ "fetched_utc": "2026-12-15T14:32:59+00:00",
  "log": [
   {
    "tag": "A11 DE→PL 2026-12",
    "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"95438b1e6dd6ccf379bf3647dd4e6c38\",\"timestamp\":\"2026-12-14T11"
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"f44cb13d3992a93208923738144b7b25\",\"timestamp\":\"2026-12-15T14"
   },
   {
    "tag": "A11 DE→PL 2026-12",
    "ok": true,
-   "note": "len=54012"
+   "note": "len=67161"
+  },
+  {
+   "tag": "A11 PL→DE 2026-12",
+   "ok": false,
+   "note": "HTTP 527 {\"uuAppErrorMap\":{\"uu-gateway-router/interruptedConnection\":{\"id\":\"d3aba679a366eca3698e2f42fb09665d\",\"timestamp\":\"2026-1"
   },
   {
    "tag": "A11 PL→DE 2026-12",
@@ -19,12 +24,12 @@
   {
    "tag": "A11 CZ→PL 2026-12",
    "ok": true,
-   "note": "len=5397"
+   "note": "len=5877"
   },
   {
    "tag": "A11 PL→CZ 2026-12",
    "ok": true,
-   "note": "len=50363"
+   "note": "len=63265"
   },
   {
    "tag": "A11 SK→PL 2026-12",
@@ -33,48 +38,38 @@
   },
   {
    "tag": "A11 PL→SK 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"294ff4946558c484f07fefbeedc2ff11\",\"timestamp\":\"2026-12-14T11"
-  },
-  {
-   "tag": "A11 PL→SK 2026-12",
    "ok": true,
-   "note": "len=53101"
+   "note": "len=66153"
   },
   {
    "tag": "A11 LT→PL 2026-12",
    "ok": true,
-   "note": "len=36067"
+   "note": "len=47853"
   },
   {
    "tag": "A11 PL→LT 2026-12",
    "ok": true,
-   "note": "len=23912"
+   "note": "len=26999"
   },
   {
    "tag": "A11 SE4→PL 2026-12",
    "ok": true,
-   "note": "len=38593"
+   "note": "len=51155"
   },
   {
    "tag": "A11 PL→SE4 2026-12",
    "ok": true,
-   "note": "len=4387"
-  },
-  {
-   "tag": "A11 UA→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"9d7d8f23d4a6ffb47239ca3f3b170cb1\",\"timestamp\":\"2026-12-14T11"
+   "note": "len=4510"
   },
   {
    "tag": "A11 UA→PL 2026-12",
    "ok": true,
-   "note": "len=8225"
+   "note": "len=8936"
   },
   {
    "tag": "A11 PL→UA 2026-12",
    "ok": true,
-   "note": "len=47250"
+   "note": "len=59883"
   }
  ]
 }
