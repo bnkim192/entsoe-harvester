@@ -1,6 +1,6 @@
 {
  "base": "https://api.raporty.pse.pl/api",
- "fetched_utc": "2026-12-17T00:07:00+00:00",
+ "fetched_utc": "2026-12-17T22:21:32+00:00",
  "status": 404,
  "content_type": "application/json; charset=utf-8",
  "head": "{\"error\":{\"code\":\"EntityNotFound\",\"message\":\"Invalid Entity path: .\",\"status\":404}}",
