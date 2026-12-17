@@ -1187,6 +1187,30 @@
    "total_imp": 54.145,
    "total_exp": 43.157,
    "total_net": 10.988
+  },
+  {
+   "date": "2026-12-16",
+   "DE_imp": 34.941,
+   "DE_exp": 0.0,
+   "DE_net": 34.941,
+   "CZ_imp": 0.0,
+   "CZ_exp": 33.215,
+   "CZ_net": -33.215,
+   "SK_imp": 0.0,
+   "SK_exp": 21.661,
+   "SK_net": -21.661,
+   "LT_imp": 4.802,
+   "LT_exp": 0.004,
+   "LT_net": 4.798,
+   "SE4_imp": 8.509,
+   "SE4_exp": 0.0,
+   "SE4_net": 8.509,
+   "UA_imp": 0.014,
+   "UA_exp": 5.402,
+   "UA_net": -5.388,
+   "total_imp": 48.266,
+   "total_exp": 60.282,
+   "total_net": -12.016
   }
  ]
 }
