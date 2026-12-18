@@ -1,35 +1,25 @@
 {
- "fetched_utc": "2026-12-17T22:21:32+00:00",
+ "fetched_utc": "2026-12-18T22:21:46+00:00",
  "log": [
   {
    "tag": "A11 DE→PL 2026-12",
    "ok": true,
-   "note": "len=59299"
+   "note": "len=59295"
   },
   {
    "tag": "A11 PL→DE 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"7e4ea3b1663fcd85534e8f94c71abbbe\",\"timestamp\":\"2026-12-17T22"
-  },
-  {
-   "tag": "A11 CZ→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"6673c4dc93d233b372be54e773c445a8\",\"timestamp\":\"2026-12-17T22"
-  },
-  {
-   "tag": "A11 CZ→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 527 {\"uuAppErrorMap\":{\"uu-gateway-router/interruptedConnection\":{\"id\":\"6d9a77c7cf0d3cd15d79a2511d7a3364\",\"timestamp\":\"2026-1"
+   "ok": true,
+   "note": "len=1509"
   },
   {
    "tag": "A11 CZ→PL 2026-12",
    "ok": true,
-   "note": "len=5845"
+   "note": "len=1985"
   },
   {
    "tag": "A11 PL→CZ 2026-12",
    "ok": true,
-   "note": "len=55355"
+   "note": "len=58765"
   },
   {
    "tag": "A11 SK→PL 2026-12",
@@ -39,22 +29,27 @@
   {
    "tag": "A11 PL→SK 2026-12",
    "ok": true,
-   "note": "len=58178"
+   "note": "len=58297"
   },
   {
    "tag": "A11 LT→PL 2026-12",
    "ok": true,
-   "note": "len=49030"
+   "note": "len=52037"
   },
   {
    "tag": "A11 PL→LT 2026-12",
    "ok": true,
-   "note": "len=15702"
+   "note": "len=11958"
   },
   {
    "tag": "A11 SE4→PL 2026-12",
    "ok": true,
-   "note": "len=44846"
+   "note": "len=45968"
+  },
+  {
+   "tag": "A11 PL→SE4 2026-12",
+   "ok": false,
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"ad4bdd6e1d3c8c7d891413e29c200945\",\"timestamp\":\"2026-12-18T22"
   },
   {
    "tag": "A11 PL→SE4 2026-12",
@@ -64,12 +59,12 @@
   {
    "tag": "A11 UA→PL 2026-12",
    "ok": true,
-   "note": "len=7117"
+   "note": "len=6758"
   },
   {
    "tag": "A11 PL→UA 2026-12",
    "ok": true,
-   "note": "len=51480"
+   "note": "len=51721"
   }
  ]
 }
