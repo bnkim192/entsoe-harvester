@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T01:36:20+00:00",
+ "fetched_utc": "2026-12-21T03:07:43+00:00",
  "log": [
   {
    "tag": "A80 offset 0",
@@ -9,7 +9,7 @@
   {
    "tag": "A80 offset 200",
    "ok": true,
-   "note": "문서 43건"
+   "note": "문서 30건"
   },
   {
    "tag": "A77 offset 0",
