@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T03:08:57+00:00",
+ "fetched_utc": "2026-12-22T00:59:26+00:00",
  "start": "2020-01-01",
  "agsi_recent": [
   {
@@ -13,58 +13,52 @@
   {
    "page": 1,
    "status": 200,
-   "len": 147080
+   "len": 147078
   },
   {
    "page": 2,
    "status": 200,
-   "len": 146256
+   "len": 146261
   },
   {
    "page": 3,
    "status": 200,
-   "len": 146116
+   "len": 146112
   },
   {
    "page": 4,
    "status": 200,
-   "len": 145687
+   "len": 145689
   },
   {
    "page": 5,
    "status": 200,
-   "len": 145131
+   "len": 145141
   },
   {
    "page": 6,
    "status": 200,
-   "len": 143103
+   "len": 143100
   },
   {
    "page": 7,
    "status": 200,
-   "len": 143036
+   "len": 143040
   },
   {
    "page": 8,
    "status": 200,
-   "len": 143088
+   "len": 143087
   },
   {
    "page": 9,
    "status": 200,
-   "len": 69239
-  }
- ],
- "agsi_empty": [
-  {
-   "page": 6,
-   "head": "{\"last_page\":9,\"total\":0,\"dataset\":\"\",\"gas_day\":\"2026-12-19\",\"data\":[]}"
+   "len": 69716
   }
  ],
  "agsi": {
   "status": 200,
-  "rows": 2565,
+  "rows": 2566,
   "key_set": false,
   "last_page": 9
  }

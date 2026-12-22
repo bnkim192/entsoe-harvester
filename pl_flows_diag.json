@@ -1,20 +1,15 @@
 {
- "fetched_utc": "2026-12-21T03:07:42+00:00",
+ "fetched_utc": "2026-12-22T00:59:23+00:00",
  "log": [
   {
    "tag": "A11 DE→PL 2026-12",
    "ok": true,
-   "note": "len=48056"
+   "note": "len=58743"
   },
   {
    "tag": "A11 PL→DE 2026-12",
    "ok": true,
-   "note": "len=10176"
-  },
-  {
-   "tag": "A11 CZ→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"f1885b8930a54c86168ec8874066cd6c\",\"timestamp\":\"2026-12-21T03"
+   "note": "len=11269"
   },
   {
    "tag": "A11 CZ→PL 2026-12",
@@ -24,12 +19,7 @@
   {
    "tag": "A11 PL→CZ 2026-12",
    "ok": true,
-   "note": "len=49623"
-  },
-  {
-   "tag": "A11 SK→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"e45ff159776f13adbb0211b73835ce4f\",\"timestamp\":\"2026-12-21T03"
+   "note": "len=60383"
   },
   {
    "tag": "A11 SK→PL 2026-12",
@@ -39,22 +29,17 @@
   {
    "tag": "A11 PL→SK 2026-12",
    "ok": true,
-   "note": "len=48753"
+   "note": "len=59263"
   },
   {
    "tag": "A11 LT→PL 2026-12",
    "ok": true,
-   "note": "len=48185"
-  },
-  {
-   "tag": "A11 PL→LT 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"69bf7a5b3b7397897449bf79c27b6bd7\",\"timestamp\":\"2026-12-21T03"
+   "note": "len=58556"
   },
   {
    "tag": "A11 PL→LT 2026-12",
    "ok": true,
-   "note": "len=3406"
+   "note": "len=3999"
   },
   {
    "tag": "A11 SE4→PL 2026-12",
@@ -64,17 +49,17 @@
   {
    "tag": "A11 PL→SE4 2026-12",
    "ok": true,
-   "note": "len=8699"
+   "note": "len=19010"
   },
   {
    "tag": "A11 UA→PL 2026-12",
    "ok": true,
-   "note": "len=9783"
+   "note": "len=17117"
   },
   {
    "tag": "A11 PL→UA 2026-12",
    "ok": true,
-   "note": "len=41087"
+   "note": "len=44804"
   }
  ]
 }
