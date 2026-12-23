@@ -1,25 +1,30 @@
 {
- "fetched_utc": "2026-12-22T23:38:45+00:00",
+ "fetched_utc": "2026-12-23T23:29:55+00:00",
  "log": [
   {
    "tag": "A11 DE→PL 2026-12",
    "ok": true,
-   "note": "len=58128"
+   "note": "len=58006"
+  },
+  {
+   "tag": "A11 PL→DE 2026-12",
+   "ok": false,
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"39d297979cc8b18fbc3dac9f97bf6447\",\"timestamp\":\"2026-12-23T23"
   },
   {
    "tag": "A11 PL→DE 2026-12",
    "ok": true,
-   "note": "len=11269"
+   "note": "len=12596"
   },
   {
    "tag": "A11 CZ→PL 2026-12",
    "ok": true,
-   "note": "len=7595"
+   "note": "len=8918"
   },
   {
    "tag": "A11 PL→CZ 2026-12",
    "ok": true,
-   "note": "len=53992"
+   "note": "len=52992"
   },
   {
    "tag": "A11 SK→PL 2026-12",
@@ -29,47 +34,37 @@
   {
    "tag": "A11 PL→SK 2026-12",
    "ok": true,
-   "note": "len=55214"
+   "note": "len=55317"
   },
   {
    "tag": "A11 LT→PL 2026-12",
    "ok": true,
-   "note": "len=54638"
+   "note": "len=50180"
   },
   {
    "tag": "A11 PL→LT 2026-12",
    "ok": true,
-   "note": "len=8554"
-  },
-  {
-   "tag": "A11 SE4→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"eb71582452dc8e97c2122b9f4e9d97b1\",\"timestamp\":\"2026-12-22T23"
-  },
-  {
-   "tag": "A11 SE4→PL 2026-12",
-   "ok": false,
-   "note": "HTTP 527 {\"uuAppErrorMap\":{\"uu-gateway-router/interruptedConnection\":{\"id\":\"799bca2960b28eb878da878fc066f260\",\"timestamp\":\"2026-1"
+   "note": "len=13608"
   },
   {
    "tag": "A11 SE4→PL 2026-12",
    "ok": true,
-   "note": "len=25450"
+   "note": "len=14216"
   },
   {
    "tag": "A11 PL→SE4 2026-12",
    "ok": true,
-   "note": "len=28491"
+   "note": "len=39405"
   },
   {
    "tag": "A11 UA→PL 2026-12",
    "ok": true,
-   "note": "len=24681"
+   "note": "len=22060"
   },
   {
    "tag": "A11 PL→UA 2026-12",
    "ok": true,
-   "note": "len=36942"
+   "note": "len=39229"
   }
  ]
 }
