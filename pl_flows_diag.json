@@ -1,70 +1,75 @@
 {
- "fetched_utc": "2026-12-23T23:29:55+00:00",
+ "fetched_utc": "2026-12-24T23:23:08+00:00",
  "log": [
   {
    "tag": "A11 DE→PL 2026-12",
    "ok": true,
-   "note": "len=58006"
-  },
-  {
-   "tag": "A11 PL→DE 2026-12",
-   "ok": false,
-   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"39d297979cc8b18fbc3dac9f97bf6447\",\"timestamp\":\"2026-12-23T23"
+   "note": "len=58015"
   },
   {
    "tag": "A11 PL→DE 2026-12",
    "ok": true,
-   "note": "len=12596"
+   "note": "len=15722"
   },
   {
    "tag": "A11 CZ→PL 2026-12",
    "ok": true,
-   "note": "len=8918"
+   "note": "len=8916"
   },
   {
    "tag": "A11 PL→CZ 2026-12",
    "ok": true,
-   "note": "len=52992"
+   "note": "len=52995"
   },
   {
    "tag": "A11 SK→PL 2026-12",
    "ok": true,
-   "note": "len=6181"
+   "note": "len=6179"
+  },
+  {
+   "tag": "A11 PL→SK 2026-12",
+   "ok": false,
+   "note": "HTTP 527 {\"uuAppErrorMap\":{\"uu-gateway-router/interruptedConnection\":{\"id\":\"fb8185c21fba9c54eca0ce983d2f7a3a\",\"timestamp\":\"2026-1"
   },
   {
    "tag": "A11 PL→SK 2026-12",
    "ok": true,
-   "note": "len=55317"
+   "note": "len=55346"
+  },
+  {
+   "tag": "A11 LT→PL 2026-12",
+   "ok": false,
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"b15898097de7a72ceaca2223c1e8889f\",\"timestamp\":\"2026-12-24T23"
   },
   {
    "tag": "A11 LT→PL 2026-12",
    "ok": true,
-   "note": "len=50180"
+   "note": "len=42094"
   },
   {
    "tag": "A11 PL→LT 2026-12",
    "ok": true,
-   "note": "len=13608"
+   "note": "len=21915"
   },
   {
    "tag": "A11 SE4→PL 2026-12",
    "ok": true,
-   "note": "len=14216"
+   "note": "len=4017"
   },
   {
    "tag": "A11 PL→SE4 2026-12",
    "ok": true,
-   "note": "len=39405"
+   "note": "len=50747"
   },
   {
    "tag": "A11 UA→PL 2026-12",
    "ok": true,
-   "note": "len=22060"
+   "note": "len=22013"
   },
   {
    "tag": "A11 PL→UA 2026-12",
    "ok": true,
-   "note": "len=39229"
+   "note": "len=39279"
   }
  ]
 }
