@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T23:23:10+00:00",
+ "fetched_utc": "2026-12-25T23:07:57+00:00",
  "start": "2020-01-01",
  "agsi_recent": [
   {
@@ -13,7 +13,7 @@
   {
    "page": 1,
    "status": 200,
-   "len": 147084
+   "len": 147083
   },
   {
    "page": 2,
@@ -23,42 +23,52 @@
   {
    "page": 3,
    "status": 200,
-   "len": 146104
+   "len": 146102
   },
   {
    "page": 4,
    "status": 200,
-   "len": 145698
+   "len": 145701
   },
   {
    "page": 5,
    "status": 200,
-   "len": 145185
+   "len": 145192
   },
   {
    "page": 6,
    "status": 200,
-   "len": 143093
+   "len": 143099
   },
   {
    "page": 7,
    "status": 200,
-   "len": 143047
+   "len": 143043
   },
   {
    "page": 8,
    "status": 200,
-   "len": 143080
+   "len": 143078
   },
   {
    "page": 9,
    "status": 200,
-   "len": 71625
+   "len": 72104
+  }
+ ],
+ "agsi_empty": [
+  {
+   "page": 7,
+   "head": "{\"last_page\":9,\"total\":0,\"dataset\":\"\",\"gas_day\":\"2026-12-25\",\"data\":[]}"
+  },
+  {
+   "page": 7,
+   "head": "{\"last_page\":9,\"total\":0,\"dataset\":\"\",\"gas_day\":\"2026-12-25\",\"data\":[]}"
   }
  ],
  "agsi": {
   "status": 200,
-  "rows": 2572,
+  "rows": 2573,
   "key_set": false,
   "last_page": 9
  }

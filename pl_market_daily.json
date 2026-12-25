@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 23:12 UTC",
+ "generated": "2026-12-25 23:00 UTC",
  "eua": {
   "2026-12-14": 80.86,
   "2026-12-11": 81.04,
@@ -14952,8 +14952,8 @@
  "collect": [
   {
    "item": "EUA 페이지",
-   "ok": false,
-   "note": "HTTP 504 · 새로 찾은 주소 0건"
+   "ok": true,
+   "note": "HTTP 200 · 새로 찾은 주소 1건"
   },
   {
    "item": "EUA emission-spot-primary-market-auction-report-2026-data.xlsx",
@@ -14968,7 +14968,7 @@
   {
    "item": "brent",
    "ok": false,
-   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-23 23:20 UTC 수집분)"
+   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-24 23:12 UTC 수집분)"
   },
   {
    "item": "월평균 fuel_monthly",
