@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 23:00 UTC",
+ "generated": "2026-12-26 22:09 UTC",
  "eua": {
   "2026-12-14": 80.86,
   "2026-12-11": 81.04,
@@ -14968,12 +14968,17 @@
   {
    "item": "brent",
    "ok": false,
-   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-24 23:12 UTC 수집분)"
+   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-25 23:00 UTC 수집분)"
   },
   {
    "item": "월평균 fuel_monthly",
-   "ok": true,
-   "note": "계열 ['WB_TTF_EU', 'WB_COAL_AU', 'WB_COAL_ZA', 'WB_HH_US', 'WB_LNG_JP', 'EUA_EUA_EEXauc'] · 최신 {'WB_TTF_EU': '2026-11', 'WB_COAL_AU': '2026-11', 'WB_COAL_ZA': '2026-11', 'WB_HH_US': '2026-11', 'WB_LNG_JP': '2026-11', 'EUA_EUA_EEXauc': '2026-11'}"
+   "ok": false,
+   "note": "HTTP 503"
+  },
+  {
+   "item": "monthly",
+   "ok": false,
+   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-25 23:00 UTC 수집분)"
   },
   {
    "item": "환율 ECB",
@@ -14983,22 +14988,22 @@
   {
    "item": "TGE gas_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE gas_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   }
  ]
 }
