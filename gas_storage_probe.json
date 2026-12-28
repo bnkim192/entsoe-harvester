@@ -1,11 +1,11 @@
 {
- "fetched_utc": "2026-12-27T22:44:33+00:00",
+ "fetched_utc": "2026-12-28T03:47:14+00:00",
  "start": "2020-01-01",
  "agsi_recent": [
   {
    "try": 1,
    "status": 200,
-   "rows": 21,
+   "rows": 20,
    "head": ""
   }
  ],
@@ -58,7 +58,7 @@
  ],
  "agsi": {
   "status": 200,
-  "rows": 2573,
+  "rows": 2572,
   "key_set": false,
   "last_page": 9
  }

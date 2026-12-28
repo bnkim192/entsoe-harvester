@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T03:07:43+00:00",
+ "fetched_utc": "2026-12-28T03:46:25+00:00",
  "log": [
   {
    "tag": "A80 offset 0",
@@ -9,12 +9,12 @@
   {
    "tag": "A80 offset 200",
    "ok": true,
-   "note": "문서 30건"
+   "note": "문서 41건"
   },
   {
    "tag": "A77 offset 0",
-   "ok": true,
-   "note": "문서 4건"
+   "ok": false,
+   "note": "HTTP 599 {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"bf2cdf5e457860017987d4b5d3d25b5a\",\"timestamp\":\"2026-12-28T03:47:14.031Z\",\"type\":\"error\",\"m"
   }
  ]
 }
