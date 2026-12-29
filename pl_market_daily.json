@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 01:58 UTC",
+ "generated": "2026-12-29 23:26 UTC",
  "eua": {
   "2026-12-14": 80.86,
   "2026-12-11": 81.04,
@@ -14421,7 +14421,8 @@
    "2026-12-22": 4.4338,
    "2026-12-23": 4.4325,
    "2026-12-24": 4.4243,
-   "2026-12-28": 4.443
+   "2026-12-28": 4.443,
+   "2026-12-29": 4.435
   },
   "KRW": {
    "2025-12-22": 1738.72,
@@ -14682,7 +14683,8 @@
    "2026-12-22": 1431.26,
    "2026-12-23": 1429.46,
    "2026-12-24": 1427.52,
-   "2026-12-28": 1430.08
+   "2026-12-28": 1430.08,
+   "2026-12-29": 1419.4
   },
   "USD": {
    "2025-12-22": 1.1745,
@@ -14943,7 +14945,8 @@
    "2026-12-22": 1.069,
    "2026-12-23": 1.0678,
    "2026-12-24": 1.0695,
-   "2026-12-28": 1.0677
+   "2026-12-28": 1.0677,
+   "2026-12-29": 1.0662
   }
  },
  "units": {
@@ -14971,42 +14974,37 @@
   {
    "item": "brent",
    "ok": false,
-   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-28 03:42 UTC 수집분)"
+   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-29 01:58 UTC 수집분)"
   },
   {
    "item": "월평균 fuel_monthly",
-   "ok": false,
-   "note": "HTTP 503"
-  },
-  {
-   "item": "monthly",
-   "ok": false,
-   "note": "이번 수집 실패 → 직전 자료 유지(2026-12-28 03:42 UTC 수집분)"
+   "ok": true,
+   "note": "계열 ['WB_TTF_EU', 'WB_COAL_AU', 'WB_COAL_ZA', 'WB_HH_US', 'WB_LNG_JP', 'EUA_EUA_EEXauc'] · 최신 {'WB_TTF_EU': '2026-11', 'WB_COAL_AU': '2026-11', 'WB_COAL_ZA': '2026-11', 'WB_HH_US': '2026-11', 'WB_LNG_JP': '2026-11', 'EUA_EUA_EEXauc': '2026-11'}"
   },
   {
    "item": "환율 ECB",
    "ok": true,
-   "note": "PLN 259일 · KRW 259일 · USD 259일"
+   "note": "PLN 260일 · KRW 260일 · USD 260일"
   },
   {
    "item": "TGE gas_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_rdn",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE power_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   },
   {
    "item": "TGE gas_otf",
    "ok": false,
-   "note": "ReadTimeout"
+   "note": "ConnectionError"
   }
  ]
 }
